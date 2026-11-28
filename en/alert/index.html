@@ -393,8 +393,56 @@ form.addEventListener('submit', async (event) => {
       const confirmHint = document.getElementById('confirm-hint');
       const token = String(result.confirm_url).split('start=')[1] || '';
 
-      // Au clic, le bouton passe en attente : le site suivra la confirmation.
-      confirmLink.addEventListener('click', () => {
+      // Magasin adapté à l'appareil, pour l'écran d'installation.
+      const storeUrl = /android/i.test(navigator.userAgent)
+        ? 'https://play.google.com/store/apps/details?id=org.telegram.messenger'
+        : 'https://apps.apple.com/app/telegram-messenger/id686449807';
+
+      // Lien profond : ouvre directement l'application si elle est installée.
+      let botName = '';
+      try {
+        botName = new URL(String(result.confirm_url)).pathname.slice(1).split('/')[0];
+      } catch (error) {
+        botName = '';
+      }
+      const deepLink = 'tg://resolve?domain=' + (botName || 'carspitch_bot') +
+        (token ? '&start=' + encodeURIComponent(token) : '');
+
+      // Au clic : sur mobile, on cherche d'abord à ouvrir l'application.
+      confirmLink.addEventListener('click', (event) => {
+        const mobile = /android|iphone|ipad|ipod/i.test(navigator.userAgent);
+        if (mobile) {
+          event.preventDefault();
+
+          let opened = false;
+          const noteOpened = () => { opened = true; };
+          document.addEventListener('visibilitychange', () => {
+            if (document.hidden) noteOpened();
+          }, { once: true });
+          window.addEventListener('blur', noteOpened, { once: true });
+
+          window.location.href = deepLink;
+
+          window.setTimeout(() => {
+            if (opened) {
+              confirmLink.textContent = MESSAGES.waiting;
+              confirmLink.className = 'confirm waiting';
+              confirmHint.textContent = '';
+              pollConfirmation(token);
+              return;
+            }
+
+            // Rien ne s'est ouvert : l'application n'est pas installée.
+            feedback.className = 'feedback ok';
+            feedback.innerHTML =
+              '<strong>' + MESSAGES.installTitle + '</strong><br>' +
+              '<a class="confirm" href="' + storeUrl + '" target="_blank" rel="noopener">' +
+              MESSAGES.installButton + '</a><br>' +
+              '<span class="muted">' + MESSAGES.installHint + '</span>';
+          }, 1600);
+          return;
+        }
+
         confirmLink.textContent = MESSAGES.waiting;
         confirmLink.className = 'confirm waiting';
         confirmHint.textContent = '';
