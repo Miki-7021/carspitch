@@ -167,7 +167,21 @@ form button.sent:disabled { opacity:1; cursor:default; }
     </label>
 
     <p class="note">The Telegram channel is public: do not include a phone number, address or plate in the “car wanted” field.</p>
-    <p class="note telegram-note">Confirmation happens in Telegram. If you have no account, the app installs in two minutes: <a href="https://telegram.org/dl" target="_blank" rel="noopener">Download Telegram</a></p>
+    <p class="note telegram-note">Confirmation happens in Telegram. If you have no account, the app installs in two minutes: <a id="tg-store" href="https://telegram.org/dl" target="_blank" rel="noopener">Download Telegram</a></p>
+    <script>
+      // Sur mobile, on envoie directement vers le magasin d'applications :
+      // un fichier APK à installer à la main décourage la plupart des visiteurs.
+      (() => {
+        const link = document.getElementById('tg-store');
+        if (!link) return;
+        const ua = navigator.userAgent || '';
+        if (/android/i.test(ua)) {
+          link.href = 'https://play.google.com/store/apps/details?id=org.telegram.messenger';
+        } else if (/iphone|ipad|ipod/i.test(ua)) {
+          link.href = 'https://apps.apple.com/app/telegram-messenger/id686449807';
+        }
+      })();
+    </script>
 
     <button type="submit" id="submit">Send request</button>
     <p class="feedback" id="feedback" role="status"></p>
