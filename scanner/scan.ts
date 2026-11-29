@@ -107,12 +107,17 @@ function mergeTargets(requested: readonly Target[]): Target[] {
 
   // « Mazda3 » et « Mazda 3 » désignent le même modèle : sans cette
   // normalisation, le scan passait deux fois sur le même modèle.
-  const targetKey = (target: Target): string =>
-    `${target.brand}|${target.model}`
-      .normalize('NFD')
-      .replace(/[\u0300-\u036f]/g, '')
-      .toLowerCase()
-      .replace(/[^a-z0-9]/g, '');
+  // « Mazda3 » (catalogue) et « Mazda 3 » (saisie utilisateur) désignent le
+  // même modèle : on retire la marque répétée en tête avant de comparer.
+  const normalizeName = (value: string): string =>
+    value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
+
+  const targetKey = (target: Target): string => {
+    const brand = normalizeName(target.brand);
+    let model = normalizeName(target.model);
+    if (model.startsWith(brand)) model = model.slice(brand.length);
+    return `${brand}|${model}`;
+  };
 
   for (const target of requested) {
     const key = `${targetKey(target)}|${target.country ?? 'eu'}`;
@@ -180,7 +185,10 @@ function fuelCode(fuel: string | null): string {
  * écarter de deux ans au maximum ; sinon aucun lien n'est proposé.
  */
 const slugFor = (brand: string, model: string, year: number | null, fuel: string | null): string | null => {
-  const list = models[`${brand}|${model}`.toLowerCase()];
+  // La base peut stocker « Mazda 3 » là où le catalogue écrit « Mazda3 ».
+  const directKey = `${brand}|${model}`.toLowerCase();
+  const prefixedKey = `${brand}|${brand}${model}`.toLowerCase();
+  const list = models[directKey] ?? models[prefixedKey];
   if (!list || list.length === 0) return null;
 
   const wanted = fuelCode(fuel);
