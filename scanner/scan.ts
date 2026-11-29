@@ -146,13 +146,44 @@ const models: Record<string, Generation[]> = existsSync(new URL('./models.json',
  * Fiche carspitch la plus proche de l'année de l'annonce.
  * On privilégie une génération qui contient l'année, puis la plus proche.
  */
+/**
+ * Ramène les libellés de carburant des places de marché à nos codes.
+ * AutoScout24 renvoie « Benzin », « Benzin/Elektro », etc. selon le pays.
+ */
+function fuelCode(fuel: string | null): string {
+  const text = String(fuel ?? '').toLowerCase();
+
+  if (/elektr|electr|électr/.test(text)) return 'electrique';
+  if (/hybrid|hybr/.test(text)) return 'hybride';
+  if (/diesel|gasoil|gazole/.test(text)) return 'diesel';
+  if (/benzin|essence|petrol|gasoline|benzina|gasolina|benzine/.test(text)) return 'essence';
+  if (/lpg|gpl|autogas/.test(text)) return 'gpl';
+
+  return '';
+}
+
+/**
+ * Choix de la fiche correspondant à l'annonce.
+ *
+ * Sans année, l'ancienne version renvoyait la première génération du modèle
+ * (la plus ancienne) : le lien menait sur une fiche qui ne correspondait pas à
+ * la voiture annoncée. Désormais : l'année doit tomber dans la plage, ou s'en
+ * écarter de deux ans au maximum ; sinon aucun lien n'est proposé.
+ */
 const slugFor = (brand: string, model: string, year: number | null, fuel: string | null): string | null => {
   const list = models[`${brand}|${model}`.toLowerCase()];
   if (!list || list.length === 0) return null;
-  if (!year) return list[0].slug;
 
-  const wanted = String(fuel ?? '').toLowerCase();
-  let best = list[0];
+  const wanted = fuelCode(fuel);
+
+  if (!year) {
+    // Une seule génération documentée pour ce carburant : le lien reste sûr.
+    if (!wanted) return null;
+    const matching = list.filter((generation) => generation.slug.endsWith(`-${wanted}`));
+    return matching.length === 1 ? matching[0].slug : null;
+  }
+
+  let best: Generation | null = null;
   let bestScore = Number.NEGATIVE_INFINITY;
 
   for (const generation of list) {
@@ -160,11 +191,13 @@ const slugFor = (brand: string, model: string, year: number | null, fuel: string
     const distance = inside
       ? 0
       : Math.min(Math.abs(year - generation.from), Math.abs(year - generation.to));
+
+    // Au-delà de deux ans d'écart, la génération n'est plus la bonne.
+    if (!inside && distance > 2) continue;
+
     let score = (inside ? 1000 : 0) - distance * 10 + generation.to / 100;
 
-    // Le carburant départage deux générations de la même période : une fiche
-    // diesel ne dit rien d'une voiture essence.
-    if (wanted && generation.slug.includes(wanted)) score += 200;
+    if (wanted && generation.slug.endsWith(`-${wanted}`)) score += 200;
 
     if (score > bestScore) {
       bestScore = score;
@@ -172,7 +205,7 @@ const slugFor = (brand: string, model: string, year: number | null, fuel: string
     }
   }
 
-  return best.slug;
+  return best ? best.slug : null;
 };
 
 // ─── Mémoire des annonces déjà vues ─────────────────────────────────────────
