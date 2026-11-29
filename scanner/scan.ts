@@ -105,8 +105,17 @@ function mergeTargets(requested: readonly Target[]): Target[] {
   const seen = new Set<string>();
   const merged: Target[] = [];
 
+  // « Mazda3 » et « Mazda 3 » désignent le même modèle : sans cette
+  // normalisation, le scan passait deux fois sur le même modèle.
+  const targetKey = (target: Target): string =>
+    `${target.brand}|${target.model}`
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase()
+      .replace(/[^a-z0-9]/g, '');
+
   for (const target of requested) {
-    const key = `${target.brand}|${target.model}|${target.country ?? 'eu'}`.toLowerCase();
+    const key = `${targetKey(target)}|${target.country ?? 'eu'}`;
     if (seen.has(key)) continue;
     seen.add(key);
     merged.push(target);
@@ -116,12 +125,12 @@ function mergeTargets(requested: readonly Target[]): Target[] {
   // Un modèle déjà demandé ne doit pas être rescanné via la liste par défaut,
   // même avec un autre pays : la demande couvre déjà le cas.
   const requestedModels = new Set(
-    requested.map((target) => `${target.brand}|${target.model}`.toLowerCase()),
+    requested.map((target) => targetKey(target)),
   );
 
   for (const target of DEFAULT_TARGETS) {
     if (merged.length >= MAX_TARGETS) break;
-    if (requestedModels.has(`${target.brand}|${target.model}`.toLowerCase())) continue;
+    if (requestedModels.has(targetKey(target))) continue;
     merged.push(target);
   }
 
@@ -397,7 +406,10 @@ function buildMessage(ad: RawAd, target: Target, expected: number, discount: num
 
 async function main(): Promise<void> {
   const seen = loadSeen();
-  const targets = mergeTargets(await fetchWatchList());
+  const requested = await fetchWatchList();
+  const targets = mergeTargets(requested);
+  console.log(`veille : ${requested.length} demande(s) · ${targets.length} modèle(s) à scanner`);
+  if (requested.length > 0) console.log('  demandes : ' + requested.map((t) => `${t.brand} ${t.model}${t.country ? ' (' + t.country + ')' : ''}`).join(' · '));
   const startedAt = new Date();
   let alerts = 0;
   let scanned = 0;
