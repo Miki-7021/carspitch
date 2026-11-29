@@ -46,6 +46,8 @@ interface Target {
   maxPrice: number;
   /** Pays de la demande. Absent = tous les marchés. */
   country?: MarketCountry;
+  /** Kilométrage maximum demandé, si renseigné. */
+  maxKm?: number;
 }
 
 /** Modèles populaires en occasion : volume d'annonces suffisant pour coter. */
@@ -90,6 +92,7 @@ async function fetchWatchList(): Promise<Target[]> {
         yearFrom: item.year_from ? Number(item.year_from) : 2008,
         yearTo: item.year_to ? Number(item.year_to) : new Date().getFullYear(),
         maxPrice: item.max_price ? Number(item.max_price) : 25000,
+        maxKm: item.max_km ? Number(item.max_km) : undefined,
         country: COUNTRIES.includes(String(item.country) as MarketCountry)
           ? (String(item.country) as MarketCountry)
           : undefined,
@@ -285,7 +288,7 @@ async function sendTelegram(text: string): Promise<boolean> {
 async function notifyMatcher(ad: RawAd, target: Target): Promise<void> {
   if (DRY_RUN || !ALERT_MATCH_URL) return;
   try {
-    await fetch(ALERT_MATCH_URL, {
+    const matchResponse = await fetch(ALERT_MATCH_URL, {
       method: 'POST',
       headers: {
         'content-type': 'application/json',
@@ -306,6 +309,11 @@ async function notifyMatcher(ad: RawAd, target: Target): Promise<void> {
         slug: slugFor(target.brand, target.model, ad.year, ad.fuel),
       }),
     });
+
+    // Un refus du matcher était totalement silencieux : on le journalise.
+    if (!matchResponse.ok) {
+      console.error('alert-match', matchResponse.status, (await matchResponse.text()).slice(0, 200));
+    }
   } catch (error) {
     console.error('alert-match', error);
   }
@@ -417,7 +425,7 @@ async function main(): Promise<void> {
   const requested = await fetchWatchList();
   const targets = mergeTargets(requested);
   console.log(`veille : ${requested.length} demande(s) · ${targets.length} modèle(s) à scanner`);
-  if (requested.length > 0) console.log('  demandes : ' + requested.map((t) => `${t.brand} ${t.model}${t.country ? ' (' + t.country + ')' : ''}`).join(' · '));
+  if (requested.length > 0) console.log('  demandes : ' + requested.map((t) => `${t.brand} ${t.model} (${t.country ?? 'eu'}, ${t.yearFrom}-${t.yearTo}, ≤${t.maxPrice} €${t.maxKm ? ', ≤' + t.maxKm + ' km' : ''})`).join(' · '));
   const startedAt = new Date();
   let alerts = 0;
   let scanned = 0;
