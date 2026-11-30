@@ -288,7 +288,10 @@ function pollConfirmation(token) {
 }
 
 // Préremplissage depuis la fiche : /alerte/?brand=Honda&model=Jazz&from=2008&to=2015
-const params = new URLSearchParams(window.location.search);
+// Deux sources : l'ancre (liens récents, invisible pour Google) et les
+// paramètres classiques (liens partagés avant le changement, compatibilité).
+const hashQuery = window.location.hash.startsWith('#') ? window.location.hash.slice(1) : '';
+const params = new URLSearchParams(hashQuery || window.location.search);
 const preBrand = params.get('brand');
 const preModel = params.get('model');
 const preFrom = params.get('from');
