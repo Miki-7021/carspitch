@@ -14,7 +14,6 @@
   <url><loc>https://carspitch.app/fr/marque/renault/</loc></url>
   <url><loc>https://carspitch.app/fr/marque/opel/</loc></url>
   <url><loc>https://carspitch.app/fr/marque/nissan/</loc></url>
-  <url><loc>https://carspitch.app/fr/marque/lexus/</loc></url>
   <url><loc>https://carspitch.app/fr/marque/bmw/</loc></url>
   <url><loc>https://carspitch.app/fr/marque/mercedes/</loc></url>
   <url><loc>https://carspitch.app/fr/marque/ford/</loc></url>
@@ -45,6 +44,7 @@
   <url><loc>https://carspitch.app/fr/marque/vauxhall/</loc></url>
   <url><loc>https://carspitch.app/fr/marque/dacia/</loc></url>
   <url><loc>https://carspitch.app/fr/marque/jaguar/</loc></url>
+  <url><loc>https://carspitch.app/fr/marque/lexus/</loc></url>
   <url><loc>https://carspitch.app/fr/marque/porsche/</loc></url>
   <url><loc>https://carspitch.app/fr/marque/abarth/</loc></url>
   <url><loc>https://carspitch.app/fr/marque/buick/</loc></url>
@@ -73,7 +73,6 @@
   <url><loc>https://carspitch.app/fr/voiture/renault-scenic-2003-2009-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/mazda-mazda3-2009-2013-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/audi-e-tron-2019-2023-electrique/</loc></url>
-  <url><loc>https://carspitch.app/fr/voiture/lexus-ux-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/audi-q2-2016-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/chevrolet-colorado-2023-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/bmw-x7-2022-2025-hybride/</loc></url>
@@ -294,7 +293,6 @@
   <url><loc>https://carspitch.app/fr/voiture/mercedes-slk-1996-2004-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/renault-r5-e-tech-2024-present-electrique/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/volvo-c40-recharge-2021-2023-electrique/</loc></url>
-  <url><loc>https://carspitch.app/fr/voiture/honda-jazz-2008-2015-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/mercedes-classe-e-2002-2009-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/suzuki-s-cross-2022-2025-hybride/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/honda-nsx-1990-2005-essence/</loc></url>
@@ -371,7 +369,6 @@
   <url><loc>https://carspitch.app/fr/voiture/alfa-romeo-giulietta-2010-2014-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/audi-a3-2020-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/alfa-romeo-mito-2008-2018-diesel/</loc></url>
-  <url><loc>https://carspitch.app/fr/voiture/alpine-a110-2017-2021-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/bmw-serie-2-2021-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/mg-hs-2018-2021-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/mg-marvel-r-2021-2025-diesel/</loc></url>
@@ -380,7 +377,6 @@
   <url><loc>https://carspitch.app/fr/voiture/isuzu-d-max-2020-2024-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/fiat-punto-2009-2012-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/tesla-model-x-2021-2025-electrique/</loc></url>
-  <url><loc>https://carspitch.app/fr/voiture/genesis-gv60-2022-2024-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/alfa-romeo-stelvio-2022-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/kgm-musso-2018-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/kgm-torres-2022-present-essence/</loc></url>
@@ -400,7 +396,6 @@
   <url><loc>https://carspitch.app/fr/voiture/ford-c-max-2003-2010-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/lexus-ux-2018-2022-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/mercedes-classe-a-2018-2025-diesel/</loc></url>
-  <url><loc>https://carspitch.app/fr/voiture/lexus-es-2018-2021-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/citroen-c4-cactus-2014-2018-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/volkswagen-id2-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/toyota-hilux-2015-2020-essence/</loc></url>
@@ -647,7 +642,6 @@
   <url><loc>https://carspitch.app/fr/voiture/ford-s-max-2006-2015-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/genesis-g70-2018-2021-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/genesis-g70-2018-2021-essence/</loc></url>
-  <url><loc>https://carspitch.app/fr/voiture/genesis-gv60-2024-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/ford-s-max-2015-2024-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/ford-s-max-2015-2024-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/ford-s-max-2006-2015-essence/</loc></url>
@@ -1268,7 +1262,6 @@
   <url><loc>https://carspitch.app/fr/voiture/skoda-scala-2018-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/skoda-yeti-2009-2013-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/skoda-yeti-2013-2017-essence/</loc></url>
-  <url><loc>https://carspitch.app/fr/voiture/smart-3-2023-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/smart-fortwo-2007-2014-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/smart-fortwo-2014-2019-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/nissan-kicks-2023-2025-essence/</loc></url>
@@ -1289,7 +1282,6 @@
   <url><loc>https://carspitch.app/fr/voiture/subaru-forester-2013-2018-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/subaru-forester-2018-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/subaru-legacy-2020-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/fr/voiture/subaru-outback-2020-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/subaru-xv-2012-2017-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/suzuki-alto-2002-2008-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/subaru-outback-2009-2014-diesel/</loc></url>
@@ -1544,7 +1536,6 @@
   <url><loc>https://carspitch.app/fr/voiture/volvo-v60-2010-2018-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/volvo-v60-2010-2018-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/volvo-xc40-2017-2022-essence/</loc></url>
-  <url><loc>https://carspitch.app/fr/voiture/volvo-xc40-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/volkswagen-touareg-2018-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/volkswagen-touran-2003-2010-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/volvo-v90-2016-2025-essence/</loc></url>
@@ -1558,7 +1549,6 @@
   <url><loc>https://carspitch.app/fr/voiture/volvo-xc90-2014-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/volvo-xc90-2014-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/volvo-xc90-2002-2014-essence/</loc></url>
-  <url><loc>https://carspitch.app/fr/voiture/alpine-a110-2021-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/audi-q8-2023-2025-hybride/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/bmw-serie-5-2023-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/audi-tt-1998-2006-diesel/</loc></url>
@@ -1571,22 +1561,17 @@
   <url><loc>https://carspitch.app/fr/voiture/citroen-c3-2024-present-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/citroen-c5-aircross-2024-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/citroen-c5-x-2022-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/fr/voiture/chevrolet-silverado-1500-2014-2018-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/cupra-terramar-2024-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/fiat-panda-2021-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/dacia-duster-2023-2025-diesel/</loc></url>
-  <url><loc>https://carspitch.app/fr/voiture/ford-f-150-2009-2014-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/ford-f-150-2021-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/ford-ranger-2022-2025-diesel/</loc></url>
-  <url><loc>https://carspitch.app/fr/voiture/genesis-gv60-2024-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/ford-f-150-2004-2008-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/ford-ranger-2022-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/genesis-g70-2021-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/genesis-gv70-2024-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/ford-mustang-2024-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/fr/voiture/genesis-gv60-2022-2024-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/honda-e-2019-2024-diesel/</loc></url>
-  <url><loc>https://carspitch.app/fr/voiture/honda-jazz-2001-2008-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/honda-zr-v-2022-present-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/gmc-canyon-2023-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/isuzu-d-max-2024-2025-essence/</loc></url>
@@ -1602,7 +1587,6 @@
   <url><loc>https://carspitch.app/fr/voiture/mazda-cx-60-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/mg-mg5-2020-2022-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/mg-mg5-2022-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/fr/voiture/mini-mini-2023-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/mercedes-glc-2022-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/mercedes-glc-2022-present-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/mg-zs-2024-present-essence/</loc></url>
@@ -1610,14 +1594,11 @@
   <url><loc>https://carspitch.app/fr/voiture/mercedes-eqe-2024-2025-electrique/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/mitsubishi-asx-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/mini-countryman-2024-present-essence/</loc></url>
-  <url><loc>https://carspitch.app/fr/voiture/mitsubishi-outlander-2006-2012-hybride/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/nissan-x-trail-2022-2025-hybride/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/mg-marvel-r-2021-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/mini-countryman-2024-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/nissan-juke-2019-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/mitsubishi-asx-2022-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/fr/voiture/skoda-citigo-2011-2019-diesel/</loc></url>
-  <url><loc>https://carspitch.app/fr/voiture/smart-1-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/subaru-crosstrek-2024-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/suzuki-swift-2024-present-hybride/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/peugeot-408-2022-2025-hybride/</loc></url>
@@ -1627,7 +1608,6 @@
   <url><loc>https://carspitch.app/fr/voiture/skoda-fabia-2021-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/peugeot-5008-2024-present-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/skoda-fabia-2021-present-essence/</loc></url>
-  <url><loc>https://carspitch.app/fr/voiture/smart-3-2023-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/suzuki-s-cross-2022-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/skoda-kodiaq-2024-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/tesla-model-x-2021-2025-essence/</loc></url>
@@ -1669,13 +1649,11 @@
   <url><loc>https://carspitch.app/fr/voiture/rivian-r1t-2022-2025-electrique/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/toyota-sienna-2021-2025-hybride/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/toyota-sequoia-2023-2025-hybride/</loc></url>
-  <url><loc>https://carspitch.app/fr/voiture/lexus-es-2021-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/jeep-renegade-2014-2025-electrique/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/kgm-rexton-2017-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/land-rover-range-rover-evoque-2019-present-l551-electrique/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/tesla-model-y-2024-2025-electrique/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/toyota-c-hr-2023-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/fr/voiture/toyota-gr-yaris-2024-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/subaru-wrx-2022-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/toyota-c-hr-2023-present-hybride/</loc></url>
   <url><loc>https://carspitch.app/fr/voiture/volkswagen-passat-2023-2025/</loc></url>
@@ -1715,7 +1693,6 @@
   <url><loc>https://carspitch.app/en/brand/renault/</loc></url>
   <url><loc>https://carspitch.app/en/brand/opel/</loc></url>
   <url><loc>https://carspitch.app/en/brand/nissan/</loc></url>
-  <url><loc>https://carspitch.app/en/brand/lexus/</loc></url>
   <url><loc>https://carspitch.app/en/brand/bmw/</loc></url>
   <url><loc>https://carspitch.app/en/brand/mercedes/</loc></url>
   <url><loc>https://carspitch.app/en/brand/ford/</loc></url>
@@ -1746,6 +1723,7 @@
   <url><loc>https://carspitch.app/en/brand/vauxhall/</loc></url>
   <url><loc>https://carspitch.app/en/brand/dacia/</loc></url>
   <url><loc>https://carspitch.app/en/brand/jaguar/</loc></url>
+  <url><loc>https://carspitch.app/en/brand/lexus/</loc></url>
   <url><loc>https://carspitch.app/en/brand/porsche/</loc></url>
   <url><loc>https://carspitch.app/en/brand/abarth/</loc></url>
   <url><loc>https://carspitch.app/en/brand/buick/</loc></url>
@@ -1774,7 +1752,6 @@
   <url><loc>https://carspitch.app/en/car/renault-scenic-2003-2009-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/mazda-mazda3-2009-2013-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/audi-e-tron-2019-2023-electrique/</loc></url>
-  <url><loc>https://carspitch.app/en/car/lexus-ux-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/audi-q2-2016-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/chevrolet-colorado-2023-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/bmw-x7-2022-2025-hybride/</loc></url>
@@ -1995,7 +1972,6 @@
   <url><loc>https://carspitch.app/en/car/mercedes-slk-1996-2004-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/renault-r5-e-tech-2024-present-electrique/</loc></url>
   <url><loc>https://carspitch.app/en/car/volvo-c40-recharge-2021-2023-electrique/</loc></url>
-  <url><loc>https://carspitch.app/en/car/honda-jazz-2008-2015-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/mercedes-classe-e-2002-2009-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/suzuki-s-cross-2022-2025-hybride/</loc></url>
   <url><loc>https://carspitch.app/en/car/honda-nsx-1990-2005-essence/</loc></url>
@@ -2072,7 +2048,6 @@
   <url><loc>https://carspitch.app/en/car/alfa-romeo-giulietta-2010-2014-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/audi-a3-2020-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/alfa-romeo-mito-2008-2018-diesel/</loc></url>
-  <url><loc>https://carspitch.app/en/car/alpine-a110-2017-2021-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/bmw-serie-2-2021-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/mg-hs-2018-2021-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/mg-marvel-r-2021-2025-diesel/</loc></url>
@@ -2081,7 +2056,6 @@
   <url><loc>https://carspitch.app/en/car/isuzu-d-max-2020-2024-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/fiat-punto-2009-2012-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/tesla-model-x-2021-2025-electrique/</loc></url>
-  <url><loc>https://carspitch.app/en/car/genesis-gv60-2022-2024-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/alfa-romeo-stelvio-2022-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/kgm-musso-2018-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/kgm-torres-2022-present-essence/</loc></url>
@@ -2101,7 +2075,6 @@
   <url><loc>https://carspitch.app/en/car/ford-c-max-2003-2010-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/lexus-ux-2018-2022-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/mercedes-classe-a-2018-2025-diesel/</loc></url>
-  <url><loc>https://carspitch.app/en/car/lexus-es-2018-2021-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/citroen-c4-cactus-2014-2018-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/volkswagen-id2-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/toyota-hilux-2015-2020-essence/</loc></url>
@@ -2348,7 +2321,6 @@
   <url><loc>https://carspitch.app/en/car/ford-s-max-2006-2015-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/genesis-g70-2018-2021-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/genesis-g70-2018-2021-essence/</loc></url>
-  <url><loc>https://carspitch.app/en/car/genesis-gv60-2024-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/ford-s-max-2015-2024-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/ford-s-max-2015-2024-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/ford-s-max-2006-2015-essence/</loc></url>
@@ -2969,7 +2941,6 @@
   <url><loc>https://carspitch.app/en/car/skoda-scala-2018-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/skoda-yeti-2009-2013-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/skoda-yeti-2013-2017-essence/</loc></url>
-  <url><loc>https://carspitch.app/en/car/smart-3-2023-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/smart-fortwo-2007-2014-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/smart-fortwo-2014-2019-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/nissan-kicks-2023-2025-essence/</loc></url>
@@ -2990,7 +2961,6 @@
   <url><loc>https://carspitch.app/en/car/subaru-forester-2013-2018-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/subaru-forester-2018-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/subaru-legacy-2020-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/en/car/subaru-outback-2020-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/subaru-xv-2012-2017-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/suzuki-alto-2002-2008-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/subaru-outback-2009-2014-diesel/</loc></url>
@@ -3245,7 +3215,6 @@
   <url><loc>https://carspitch.app/en/car/volvo-v60-2010-2018-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/volvo-v60-2010-2018-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/volvo-xc40-2017-2022-essence/</loc></url>
-  <url><loc>https://carspitch.app/en/car/volvo-xc40-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/volkswagen-touareg-2018-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/volkswagen-touran-2003-2010-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/volvo-v90-2016-2025-essence/</loc></url>
@@ -3259,7 +3228,6 @@
   <url><loc>https://carspitch.app/en/car/volvo-xc90-2014-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/volvo-xc90-2014-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/volvo-xc90-2002-2014-essence/</loc></url>
-  <url><loc>https://carspitch.app/en/car/alpine-a110-2021-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/audi-q8-2023-2025-hybride/</loc></url>
   <url><loc>https://carspitch.app/en/car/bmw-serie-5-2023-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/audi-tt-1998-2006-diesel/</loc></url>
@@ -3272,22 +3240,17 @@
   <url><loc>https://carspitch.app/en/car/citroen-c3-2024-present-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/citroen-c5-aircross-2024-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/citroen-c5-x-2022-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/en/car/chevrolet-silverado-1500-2014-2018-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/cupra-terramar-2024-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/fiat-panda-2021-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/dacia-duster-2023-2025-diesel/</loc></url>
-  <url><loc>https://carspitch.app/en/car/ford-f-150-2009-2014-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/ford-f-150-2021-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/ford-ranger-2022-2025-diesel/</loc></url>
-  <url><loc>https://carspitch.app/en/car/genesis-gv60-2024-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/ford-f-150-2004-2008-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/ford-ranger-2022-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/genesis-g70-2021-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/genesis-gv70-2024-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/ford-mustang-2024-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/en/car/genesis-gv60-2022-2024-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/honda-e-2019-2024-diesel/</loc></url>
-  <url><loc>https://carspitch.app/en/car/honda-jazz-2001-2008-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/honda-zr-v-2022-present-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/gmc-canyon-2023-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/isuzu-d-max-2024-2025-essence/</loc></url>
@@ -3303,7 +3266,6 @@
   <url><loc>https://carspitch.app/en/car/mazda-cx-60-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/mg-mg5-2020-2022-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/mg-mg5-2022-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/en/car/mini-mini-2023-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/mercedes-glc-2022-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/mercedes-glc-2022-present-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/mg-zs-2024-present-essence/</loc></url>
@@ -3311,14 +3273,11 @@
   <url><loc>https://carspitch.app/en/car/mercedes-eqe-2024-2025-electrique/</loc></url>
   <url><loc>https://carspitch.app/en/car/mitsubishi-asx-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/mini-countryman-2024-present-essence/</loc></url>
-  <url><loc>https://carspitch.app/en/car/mitsubishi-outlander-2006-2012-hybride/</loc></url>
   <url><loc>https://carspitch.app/en/car/nissan-x-trail-2022-2025-hybride/</loc></url>
   <url><loc>https://carspitch.app/en/car/mg-marvel-r-2021-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/mini-countryman-2024-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/nissan-juke-2019-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/mitsubishi-asx-2022-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/en/car/skoda-citigo-2011-2019-diesel/</loc></url>
-  <url><loc>https://carspitch.app/en/car/smart-1-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/subaru-crosstrek-2024-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/suzuki-swift-2024-present-hybride/</loc></url>
   <url><loc>https://carspitch.app/en/car/peugeot-408-2022-2025-hybride/</loc></url>
@@ -3328,7 +3287,6 @@
   <url><loc>https://carspitch.app/en/car/skoda-fabia-2021-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/peugeot-5008-2024-present-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/skoda-fabia-2021-present-essence/</loc></url>
-  <url><loc>https://carspitch.app/en/car/smart-3-2023-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/suzuki-s-cross-2022-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/skoda-kodiaq-2024-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/tesla-model-x-2021-2025-essence/</loc></url>
@@ -3370,13 +3328,11 @@
   <url><loc>https://carspitch.app/en/car/rivian-r1t-2022-2025-electrique/</loc></url>
   <url><loc>https://carspitch.app/en/car/toyota-sienna-2021-2025-hybride/</loc></url>
   <url><loc>https://carspitch.app/en/car/toyota-sequoia-2023-2025-hybride/</loc></url>
-  <url><loc>https://carspitch.app/en/car/lexus-es-2021-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/jeep-renegade-2014-2025-electrique/</loc></url>
   <url><loc>https://carspitch.app/en/car/kgm-rexton-2017-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/land-rover-range-rover-evoque-2019-present-l551-electrique/</loc></url>
   <url><loc>https://carspitch.app/en/car/tesla-model-y-2024-2025-electrique/</loc></url>
   <url><loc>https://carspitch.app/en/car/toyota-c-hr-2023-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/en/car/toyota-gr-yaris-2024-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/en/car/subaru-wrx-2022-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/en/car/toyota-c-hr-2023-present-hybride/</loc></url>
   <url><loc>https://carspitch.app/en/car/volkswagen-passat-2023-2025/</loc></url>
@@ -3416,7 +3372,6 @@
   <url><loc>https://carspitch.app/de/marke/renault/</loc></url>
   <url><loc>https://carspitch.app/de/marke/opel/</loc></url>
   <url><loc>https://carspitch.app/de/marke/nissan/</loc></url>
-  <url><loc>https://carspitch.app/de/marke/lexus/</loc></url>
   <url><loc>https://carspitch.app/de/marke/bmw/</loc></url>
   <url><loc>https://carspitch.app/de/marke/mercedes/</loc></url>
   <url><loc>https://carspitch.app/de/marke/ford/</loc></url>
@@ -3447,6 +3402,7 @@
   <url><loc>https://carspitch.app/de/marke/vauxhall/</loc></url>
   <url><loc>https://carspitch.app/de/marke/dacia/</loc></url>
   <url><loc>https://carspitch.app/de/marke/jaguar/</loc></url>
+  <url><loc>https://carspitch.app/de/marke/lexus/</loc></url>
   <url><loc>https://carspitch.app/de/marke/porsche/</loc></url>
   <url><loc>https://carspitch.app/de/marke/abarth/</loc></url>
   <url><loc>https://carspitch.app/de/marke/buick/</loc></url>
@@ -3475,7 +3431,6 @@
   <url><loc>https://carspitch.app/de/auto/renault-scenic-2003-2009-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/mazda-mazda3-2009-2013-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/audi-e-tron-2019-2023-electrique/</loc></url>
-  <url><loc>https://carspitch.app/de/auto/lexus-ux-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/audi-q2-2016-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/chevrolet-colorado-2023-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/bmw-x7-2022-2025-hybride/</loc></url>
@@ -3696,7 +3651,6 @@
   <url><loc>https://carspitch.app/de/auto/mercedes-slk-1996-2004-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/renault-r5-e-tech-2024-present-electrique/</loc></url>
   <url><loc>https://carspitch.app/de/auto/volvo-c40-recharge-2021-2023-electrique/</loc></url>
-  <url><loc>https://carspitch.app/de/auto/honda-jazz-2008-2015-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/mercedes-classe-e-2002-2009-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/suzuki-s-cross-2022-2025-hybride/</loc></url>
   <url><loc>https://carspitch.app/de/auto/honda-nsx-1990-2005-essence/</loc></url>
@@ -3773,7 +3727,6 @@
   <url><loc>https://carspitch.app/de/auto/alfa-romeo-giulietta-2010-2014-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/audi-a3-2020-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/alfa-romeo-mito-2008-2018-diesel/</loc></url>
-  <url><loc>https://carspitch.app/de/auto/alpine-a110-2017-2021-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/bmw-serie-2-2021-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/mg-hs-2018-2021-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/mg-marvel-r-2021-2025-diesel/</loc></url>
@@ -3782,7 +3735,6 @@
   <url><loc>https://carspitch.app/de/auto/isuzu-d-max-2020-2024-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/fiat-punto-2009-2012-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/tesla-model-x-2021-2025-electrique/</loc></url>
-  <url><loc>https://carspitch.app/de/auto/genesis-gv60-2022-2024-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/alfa-romeo-stelvio-2022-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/kgm-musso-2018-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/kgm-torres-2022-present-essence/</loc></url>
@@ -3802,7 +3754,6 @@
   <url><loc>https://carspitch.app/de/auto/ford-c-max-2003-2010-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/lexus-ux-2018-2022-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/mercedes-classe-a-2018-2025-diesel/</loc></url>
-  <url><loc>https://carspitch.app/de/auto/lexus-es-2018-2021-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/citroen-c4-cactus-2014-2018-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/volkswagen-id2-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/toyota-hilux-2015-2020-essence/</loc></url>
@@ -4049,7 +4000,6 @@
   <url><loc>https://carspitch.app/de/auto/ford-s-max-2006-2015-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/genesis-g70-2018-2021-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/genesis-g70-2018-2021-essence/</loc></url>
-  <url><loc>https://carspitch.app/de/auto/genesis-gv60-2024-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/ford-s-max-2015-2024-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/ford-s-max-2015-2024-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/ford-s-max-2006-2015-essence/</loc></url>
@@ -4670,7 +4620,6 @@
   <url><loc>https://carspitch.app/de/auto/skoda-scala-2018-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/skoda-yeti-2009-2013-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/skoda-yeti-2013-2017-essence/</loc></url>
-  <url><loc>https://carspitch.app/de/auto/smart-3-2023-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/smart-fortwo-2007-2014-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/smart-fortwo-2014-2019-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/nissan-kicks-2023-2025-essence/</loc></url>
@@ -4691,7 +4640,6 @@
   <url><loc>https://carspitch.app/de/auto/subaru-forester-2013-2018-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/subaru-forester-2018-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/subaru-legacy-2020-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/de/auto/subaru-outback-2020-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/subaru-xv-2012-2017-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/suzuki-alto-2002-2008-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/subaru-outback-2009-2014-diesel/</loc></url>
@@ -4946,7 +4894,6 @@
   <url><loc>https://carspitch.app/de/auto/volvo-v60-2010-2018-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/volvo-v60-2010-2018-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/volvo-xc40-2017-2022-essence/</loc></url>
-  <url><loc>https://carspitch.app/de/auto/volvo-xc40-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/volkswagen-touareg-2018-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/volkswagen-touran-2003-2010-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/volvo-v90-2016-2025-essence/</loc></url>
@@ -4960,7 +4907,6 @@
   <url><loc>https://carspitch.app/de/auto/volvo-xc90-2014-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/volvo-xc90-2014-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/volvo-xc90-2002-2014-essence/</loc></url>
-  <url><loc>https://carspitch.app/de/auto/alpine-a110-2021-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/audi-q8-2023-2025-hybride/</loc></url>
   <url><loc>https://carspitch.app/de/auto/bmw-serie-5-2023-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/audi-tt-1998-2006-diesel/</loc></url>
@@ -4973,22 +4919,17 @@
   <url><loc>https://carspitch.app/de/auto/citroen-c3-2024-present-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/citroen-c5-aircross-2024-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/citroen-c5-x-2022-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/de/auto/chevrolet-silverado-1500-2014-2018-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/cupra-terramar-2024-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/fiat-panda-2021-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/dacia-duster-2023-2025-diesel/</loc></url>
-  <url><loc>https://carspitch.app/de/auto/ford-f-150-2009-2014-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/ford-f-150-2021-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/ford-ranger-2022-2025-diesel/</loc></url>
-  <url><loc>https://carspitch.app/de/auto/genesis-gv60-2024-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/ford-f-150-2004-2008-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/ford-ranger-2022-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/genesis-g70-2021-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/genesis-gv70-2024-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/ford-mustang-2024-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/de/auto/genesis-gv60-2022-2024-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/honda-e-2019-2024-diesel/</loc></url>
-  <url><loc>https://carspitch.app/de/auto/honda-jazz-2001-2008-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/honda-zr-v-2022-present-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/gmc-canyon-2023-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/isuzu-d-max-2024-2025-essence/</loc></url>
@@ -5004,7 +4945,6 @@
   <url><loc>https://carspitch.app/de/auto/mazda-cx-60-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/mg-mg5-2020-2022-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/mg-mg5-2022-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/de/auto/mini-mini-2023-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/mercedes-glc-2022-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/mercedes-glc-2022-present-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/mg-zs-2024-present-essence/</loc></url>
@@ -5012,14 +4952,11 @@
   <url><loc>https://carspitch.app/de/auto/mercedes-eqe-2024-2025-electrique/</loc></url>
   <url><loc>https://carspitch.app/de/auto/mitsubishi-asx-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/mini-countryman-2024-present-essence/</loc></url>
-  <url><loc>https://carspitch.app/de/auto/mitsubishi-outlander-2006-2012-hybride/</loc></url>
   <url><loc>https://carspitch.app/de/auto/nissan-x-trail-2022-2025-hybride/</loc></url>
   <url><loc>https://carspitch.app/de/auto/mg-marvel-r-2021-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/mini-countryman-2024-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/nissan-juke-2019-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/mitsubishi-asx-2022-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/de/auto/skoda-citigo-2011-2019-diesel/</loc></url>
-  <url><loc>https://carspitch.app/de/auto/smart-1-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/subaru-crosstrek-2024-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/suzuki-swift-2024-present-hybride/</loc></url>
   <url><loc>https://carspitch.app/de/auto/peugeot-408-2022-2025-hybride/</loc></url>
@@ -5029,7 +4966,6 @@
   <url><loc>https://carspitch.app/de/auto/skoda-fabia-2021-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/peugeot-5008-2024-present-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/skoda-fabia-2021-present-essence/</loc></url>
-  <url><loc>https://carspitch.app/de/auto/smart-3-2023-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/suzuki-s-cross-2022-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/skoda-kodiaq-2024-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/tesla-model-x-2021-2025-essence/</loc></url>
@@ -5071,13 +5007,11 @@
   <url><loc>https://carspitch.app/de/auto/rivian-r1t-2022-2025-electrique/</loc></url>
   <url><loc>https://carspitch.app/de/auto/toyota-sienna-2021-2025-hybride/</loc></url>
   <url><loc>https://carspitch.app/de/auto/toyota-sequoia-2023-2025-hybride/</loc></url>
-  <url><loc>https://carspitch.app/de/auto/lexus-es-2021-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/jeep-renegade-2014-2025-electrique/</loc></url>
   <url><loc>https://carspitch.app/de/auto/kgm-rexton-2017-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/land-rover-range-rover-evoque-2019-present-l551-electrique/</loc></url>
   <url><loc>https://carspitch.app/de/auto/tesla-model-y-2024-2025-electrique/</loc></url>
   <url><loc>https://carspitch.app/de/auto/toyota-c-hr-2023-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/de/auto/toyota-gr-yaris-2024-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/de/auto/subaru-wrx-2022-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/de/auto/toyota-c-hr-2023-present-hybride/</loc></url>
   <url><loc>https://carspitch.app/de/auto/volkswagen-passat-2023-2025/</loc></url>
@@ -5117,7 +5051,6 @@
   <url><loc>https://carspitch.app/nl/merk/renault/</loc></url>
   <url><loc>https://carspitch.app/nl/merk/opel/</loc></url>
   <url><loc>https://carspitch.app/nl/merk/nissan/</loc></url>
-  <url><loc>https://carspitch.app/nl/merk/lexus/</loc></url>
   <url><loc>https://carspitch.app/nl/merk/bmw/</loc></url>
   <url><loc>https://carspitch.app/nl/merk/mercedes/</loc></url>
   <url><loc>https://carspitch.app/nl/merk/ford/</loc></url>
@@ -5148,6 +5081,7 @@
   <url><loc>https://carspitch.app/nl/merk/vauxhall/</loc></url>
   <url><loc>https://carspitch.app/nl/merk/dacia/</loc></url>
   <url><loc>https://carspitch.app/nl/merk/jaguar/</loc></url>
+  <url><loc>https://carspitch.app/nl/merk/lexus/</loc></url>
   <url><loc>https://carspitch.app/nl/merk/porsche/</loc></url>
   <url><loc>https://carspitch.app/nl/merk/abarth/</loc></url>
   <url><loc>https://carspitch.app/nl/merk/buick/</loc></url>
@@ -5176,7 +5110,6 @@
   <url><loc>https://carspitch.app/nl/auto/renault-scenic-2003-2009-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/mazda-mazda3-2009-2013-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/audi-e-tron-2019-2023-electrique/</loc></url>
-  <url><loc>https://carspitch.app/nl/auto/lexus-ux-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/audi-q2-2016-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/chevrolet-colorado-2023-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/bmw-x7-2022-2025-hybride/</loc></url>
@@ -5397,7 +5330,6 @@
   <url><loc>https://carspitch.app/nl/auto/mercedes-slk-1996-2004-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/renault-r5-e-tech-2024-present-electrique/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/volvo-c40-recharge-2021-2023-electrique/</loc></url>
-  <url><loc>https://carspitch.app/nl/auto/honda-jazz-2008-2015-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/mercedes-classe-e-2002-2009-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/suzuki-s-cross-2022-2025-hybride/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/honda-nsx-1990-2005-essence/</loc></url>
@@ -5474,7 +5406,6 @@
   <url><loc>https://carspitch.app/nl/auto/alfa-romeo-giulietta-2010-2014-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/audi-a3-2020-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/alfa-romeo-mito-2008-2018-diesel/</loc></url>
-  <url><loc>https://carspitch.app/nl/auto/alpine-a110-2017-2021-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/bmw-serie-2-2021-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/mg-hs-2018-2021-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/mg-marvel-r-2021-2025-diesel/</loc></url>
@@ -5483,7 +5414,6 @@
   <url><loc>https://carspitch.app/nl/auto/isuzu-d-max-2020-2024-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/fiat-punto-2009-2012-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/tesla-model-x-2021-2025-electrique/</loc></url>
-  <url><loc>https://carspitch.app/nl/auto/genesis-gv60-2022-2024-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/alfa-romeo-stelvio-2022-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/kgm-musso-2018-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/kgm-torres-2022-present-essence/</loc></url>
@@ -5503,7 +5433,6 @@
   <url><loc>https://carspitch.app/nl/auto/ford-c-max-2003-2010-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/lexus-ux-2018-2022-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/mercedes-classe-a-2018-2025-diesel/</loc></url>
-  <url><loc>https://carspitch.app/nl/auto/lexus-es-2018-2021-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/citroen-c4-cactus-2014-2018-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/volkswagen-id2-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/toyota-hilux-2015-2020-essence/</loc></url>
@@ -5750,7 +5679,6 @@
   <url><loc>https://carspitch.app/nl/auto/ford-s-max-2006-2015-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/genesis-g70-2018-2021-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/genesis-g70-2018-2021-essence/</loc></url>
-  <url><loc>https://carspitch.app/nl/auto/genesis-gv60-2024-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/ford-s-max-2015-2024-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/ford-s-max-2015-2024-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/ford-s-max-2006-2015-essence/</loc></url>
@@ -6371,7 +6299,6 @@
   <url><loc>https://carspitch.app/nl/auto/skoda-scala-2018-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/skoda-yeti-2009-2013-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/skoda-yeti-2013-2017-essence/</loc></url>
-  <url><loc>https://carspitch.app/nl/auto/smart-3-2023-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/smart-fortwo-2007-2014-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/smart-fortwo-2014-2019-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/nissan-kicks-2023-2025-essence/</loc></url>
@@ -6392,7 +6319,6 @@
   <url><loc>https://carspitch.app/nl/auto/subaru-forester-2013-2018-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/subaru-forester-2018-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/subaru-legacy-2020-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/nl/auto/subaru-outback-2020-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/subaru-xv-2012-2017-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/suzuki-alto-2002-2008-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/subaru-outback-2009-2014-diesel/</loc></url>
@@ -6647,7 +6573,6 @@
   <url><loc>https://carspitch.app/nl/auto/volvo-v60-2010-2018-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/volvo-v60-2010-2018-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/volvo-xc40-2017-2022-essence/</loc></url>
-  <url><loc>https://carspitch.app/nl/auto/volvo-xc40-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/volkswagen-touareg-2018-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/volkswagen-touran-2003-2010-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/volvo-v90-2016-2025-essence/</loc></url>
@@ -6661,7 +6586,6 @@
   <url><loc>https://carspitch.app/nl/auto/volvo-xc90-2014-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/volvo-xc90-2014-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/volvo-xc90-2002-2014-essence/</loc></url>
-  <url><loc>https://carspitch.app/nl/auto/alpine-a110-2021-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/audi-q8-2023-2025-hybride/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/bmw-serie-5-2023-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/audi-tt-1998-2006-diesel/</loc></url>
@@ -6674,22 +6598,17 @@
   <url><loc>https://carspitch.app/nl/auto/citroen-c3-2024-present-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/citroen-c5-aircross-2024-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/citroen-c5-x-2022-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/nl/auto/chevrolet-silverado-1500-2014-2018-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/cupra-terramar-2024-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/fiat-panda-2021-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/dacia-duster-2023-2025-diesel/</loc></url>
-  <url><loc>https://carspitch.app/nl/auto/ford-f-150-2009-2014-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/ford-f-150-2021-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/ford-ranger-2022-2025-diesel/</loc></url>
-  <url><loc>https://carspitch.app/nl/auto/genesis-gv60-2024-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/ford-f-150-2004-2008-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/ford-ranger-2022-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/genesis-g70-2021-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/genesis-gv70-2024-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/ford-mustang-2024-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/nl/auto/genesis-gv60-2022-2024-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/honda-e-2019-2024-diesel/</loc></url>
-  <url><loc>https://carspitch.app/nl/auto/honda-jazz-2001-2008-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/honda-zr-v-2022-present-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/gmc-canyon-2023-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/isuzu-d-max-2024-2025-essence/</loc></url>
@@ -6705,7 +6624,6 @@
   <url><loc>https://carspitch.app/nl/auto/mazda-cx-60-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/mg-mg5-2020-2022-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/mg-mg5-2022-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/nl/auto/mini-mini-2023-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/mercedes-glc-2022-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/mercedes-glc-2022-present-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/mg-zs-2024-present-essence/</loc></url>
@@ -6713,14 +6631,11 @@
   <url><loc>https://carspitch.app/nl/auto/mercedes-eqe-2024-2025-electrique/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/mitsubishi-asx-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/mini-countryman-2024-present-essence/</loc></url>
-  <url><loc>https://carspitch.app/nl/auto/mitsubishi-outlander-2006-2012-hybride/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/nissan-x-trail-2022-2025-hybride/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/mg-marvel-r-2021-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/mini-countryman-2024-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/nissan-juke-2019-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/mitsubishi-asx-2022-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/nl/auto/skoda-citigo-2011-2019-diesel/</loc></url>
-  <url><loc>https://carspitch.app/nl/auto/smart-1-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/subaru-crosstrek-2024-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/suzuki-swift-2024-present-hybride/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/peugeot-408-2022-2025-hybride/</loc></url>
@@ -6730,7 +6645,6 @@
   <url><loc>https://carspitch.app/nl/auto/skoda-fabia-2021-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/peugeot-5008-2024-present-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/skoda-fabia-2021-present-essence/</loc></url>
-  <url><loc>https://carspitch.app/nl/auto/smart-3-2023-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/suzuki-s-cross-2022-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/skoda-kodiaq-2024-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/tesla-model-x-2021-2025-essence/</loc></url>
@@ -6772,13 +6686,11 @@
   <url><loc>https://carspitch.app/nl/auto/rivian-r1t-2022-2025-electrique/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/toyota-sienna-2021-2025-hybride/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/toyota-sequoia-2023-2025-hybride/</loc></url>
-  <url><loc>https://carspitch.app/nl/auto/lexus-es-2021-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/jeep-renegade-2014-2025-electrique/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/kgm-rexton-2017-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/land-rover-range-rover-evoque-2019-present-l551-electrique/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/tesla-model-y-2024-2025-electrique/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/toyota-c-hr-2023-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/nl/auto/toyota-gr-yaris-2024-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/subaru-wrx-2022-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/toyota-c-hr-2023-present-hybride/</loc></url>
   <url><loc>https://carspitch.app/nl/auto/volkswagen-passat-2023-2025/</loc></url>
@@ -6818,7 +6730,6 @@
   <url><loc>https://carspitch.app/es/marca/renault/</loc></url>
   <url><loc>https://carspitch.app/es/marca/opel/</loc></url>
   <url><loc>https://carspitch.app/es/marca/nissan/</loc></url>
-  <url><loc>https://carspitch.app/es/marca/lexus/</loc></url>
   <url><loc>https://carspitch.app/es/marca/bmw/</loc></url>
   <url><loc>https://carspitch.app/es/marca/mercedes/</loc></url>
   <url><loc>https://carspitch.app/es/marca/ford/</loc></url>
@@ -6849,6 +6760,7 @@
   <url><loc>https://carspitch.app/es/marca/vauxhall/</loc></url>
   <url><loc>https://carspitch.app/es/marca/dacia/</loc></url>
   <url><loc>https://carspitch.app/es/marca/jaguar/</loc></url>
+  <url><loc>https://carspitch.app/es/marca/lexus/</loc></url>
   <url><loc>https://carspitch.app/es/marca/porsche/</loc></url>
   <url><loc>https://carspitch.app/es/marca/abarth/</loc></url>
   <url><loc>https://carspitch.app/es/marca/buick/</loc></url>
@@ -6877,7 +6789,6 @@
   <url><loc>https://carspitch.app/es/coche/renault-scenic-2003-2009-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/mazda-mazda3-2009-2013-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/audi-e-tron-2019-2023-electrique/</loc></url>
-  <url><loc>https://carspitch.app/es/coche/lexus-ux-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/audi-q2-2016-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/chevrolet-colorado-2023-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/bmw-x7-2022-2025-hybride/</loc></url>
@@ -7098,7 +7009,6 @@
   <url><loc>https://carspitch.app/es/coche/mercedes-slk-1996-2004-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/renault-r5-e-tech-2024-present-electrique/</loc></url>
   <url><loc>https://carspitch.app/es/coche/volvo-c40-recharge-2021-2023-electrique/</loc></url>
-  <url><loc>https://carspitch.app/es/coche/honda-jazz-2008-2015-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/mercedes-classe-e-2002-2009-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/suzuki-s-cross-2022-2025-hybride/</loc></url>
   <url><loc>https://carspitch.app/es/coche/honda-nsx-1990-2005-essence/</loc></url>
@@ -7175,7 +7085,6 @@
   <url><loc>https://carspitch.app/es/coche/alfa-romeo-giulietta-2010-2014-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/audi-a3-2020-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/alfa-romeo-mito-2008-2018-diesel/</loc></url>
-  <url><loc>https://carspitch.app/es/coche/alpine-a110-2017-2021-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/bmw-serie-2-2021-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/mg-hs-2018-2021-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/mg-marvel-r-2021-2025-diesel/</loc></url>
@@ -7184,7 +7093,6 @@
   <url><loc>https://carspitch.app/es/coche/isuzu-d-max-2020-2024-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/fiat-punto-2009-2012-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/tesla-model-x-2021-2025-electrique/</loc></url>
-  <url><loc>https://carspitch.app/es/coche/genesis-gv60-2022-2024-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/alfa-romeo-stelvio-2022-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/kgm-musso-2018-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/kgm-torres-2022-present-essence/</loc></url>
@@ -7204,7 +7112,6 @@
   <url><loc>https://carspitch.app/es/coche/ford-c-max-2003-2010-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/lexus-ux-2018-2022-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/mercedes-classe-a-2018-2025-diesel/</loc></url>
-  <url><loc>https://carspitch.app/es/coche/lexus-es-2018-2021-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/citroen-c4-cactus-2014-2018-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/volkswagen-id2-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/toyota-hilux-2015-2020-essence/</loc></url>
@@ -7451,7 +7358,6 @@
   <url><loc>https://carspitch.app/es/coche/ford-s-max-2006-2015-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/genesis-g70-2018-2021-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/genesis-g70-2018-2021-essence/</loc></url>
-  <url><loc>https://carspitch.app/es/coche/genesis-gv60-2024-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/ford-s-max-2015-2024-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/ford-s-max-2015-2024-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/ford-s-max-2006-2015-essence/</loc></url>
@@ -8072,7 +7978,6 @@
   <url><loc>https://carspitch.app/es/coche/skoda-scala-2018-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/skoda-yeti-2009-2013-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/skoda-yeti-2013-2017-essence/</loc></url>
-  <url><loc>https://carspitch.app/es/coche/smart-3-2023-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/smart-fortwo-2007-2014-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/smart-fortwo-2014-2019-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/nissan-kicks-2023-2025-essence/</loc></url>
@@ -8093,7 +7998,6 @@
   <url><loc>https://carspitch.app/es/coche/subaru-forester-2013-2018-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/subaru-forester-2018-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/subaru-legacy-2020-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/es/coche/subaru-outback-2020-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/subaru-xv-2012-2017-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/suzuki-alto-2002-2008-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/subaru-outback-2009-2014-diesel/</loc></url>
@@ -8348,7 +8252,6 @@
   <url><loc>https://carspitch.app/es/coche/volvo-v60-2010-2018-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/volvo-v60-2010-2018-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/volvo-xc40-2017-2022-essence/</loc></url>
-  <url><loc>https://carspitch.app/es/coche/volvo-xc40-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/volkswagen-touareg-2018-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/volkswagen-touran-2003-2010-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/volvo-v90-2016-2025-essence/</loc></url>
@@ -8362,7 +8265,6 @@
   <url><loc>https://carspitch.app/es/coche/volvo-xc90-2014-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/volvo-xc90-2014-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/volvo-xc90-2002-2014-essence/</loc></url>
-  <url><loc>https://carspitch.app/es/coche/alpine-a110-2021-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/audi-q8-2023-2025-hybride/</loc></url>
   <url><loc>https://carspitch.app/es/coche/bmw-serie-5-2023-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/audi-tt-1998-2006-diesel/</loc></url>
@@ -8375,22 +8277,17 @@
   <url><loc>https://carspitch.app/es/coche/citroen-c3-2024-present-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/citroen-c5-aircross-2024-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/citroen-c5-x-2022-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/es/coche/chevrolet-silverado-1500-2014-2018-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/cupra-terramar-2024-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/fiat-panda-2021-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/dacia-duster-2023-2025-diesel/</loc></url>
-  <url><loc>https://carspitch.app/es/coche/ford-f-150-2009-2014-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/ford-f-150-2021-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/ford-ranger-2022-2025-diesel/</loc></url>
-  <url><loc>https://carspitch.app/es/coche/genesis-gv60-2024-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/ford-f-150-2004-2008-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/ford-ranger-2022-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/genesis-g70-2021-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/genesis-gv70-2024-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/ford-mustang-2024-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/es/coche/genesis-gv60-2022-2024-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/honda-e-2019-2024-diesel/</loc></url>
-  <url><loc>https://carspitch.app/es/coche/honda-jazz-2001-2008-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/honda-zr-v-2022-present-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/gmc-canyon-2023-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/isuzu-d-max-2024-2025-essence/</loc></url>
@@ -8406,7 +8303,6 @@
   <url><loc>https://carspitch.app/es/coche/mazda-cx-60-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/mg-mg5-2020-2022-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/mg-mg5-2022-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/es/coche/mini-mini-2023-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/mercedes-glc-2022-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/mercedes-glc-2022-present-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/mg-zs-2024-present-essence/</loc></url>
@@ -8414,14 +8310,11 @@
   <url><loc>https://carspitch.app/es/coche/mercedes-eqe-2024-2025-electrique/</loc></url>
   <url><loc>https://carspitch.app/es/coche/mitsubishi-asx-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/mini-countryman-2024-present-essence/</loc></url>
-  <url><loc>https://carspitch.app/es/coche/mitsubishi-outlander-2006-2012-hybride/</loc></url>
   <url><loc>https://carspitch.app/es/coche/nissan-x-trail-2022-2025-hybride/</loc></url>
   <url><loc>https://carspitch.app/es/coche/mg-marvel-r-2021-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/mini-countryman-2024-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/nissan-juke-2019-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/mitsubishi-asx-2022-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/es/coche/skoda-citigo-2011-2019-diesel/</loc></url>
-  <url><loc>https://carspitch.app/es/coche/smart-1-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/subaru-crosstrek-2024-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/suzuki-swift-2024-present-hybride/</loc></url>
   <url><loc>https://carspitch.app/es/coche/peugeot-408-2022-2025-hybride/</loc></url>
@@ -8431,7 +8324,6 @@
   <url><loc>https://carspitch.app/es/coche/skoda-fabia-2021-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/peugeot-5008-2024-present-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/skoda-fabia-2021-present-essence/</loc></url>
-  <url><loc>https://carspitch.app/es/coche/smart-3-2023-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/suzuki-s-cross-2022-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/skoda-kodiaq-2024-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/tesla-model-x-2021-2025-essence/</loc></url>
@@ -8473,13 +8365,11 @@
   <url><loc>https://carspitch.app/es/coche/rivian-r1t-2022-2025-electrique/</loc></url>
   <url><loc>https://carspitch.app/es/coche/toyota-sienna-2021-2025-hybride/</loc></url>
   <url><loc>https://carspitch.app/es/coche/toyota-sequoia-2023-2025-hybride/</loc></url>
-  <url><loc>https://carspitch.app/es/coche/lexus-es-2021-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/jeep-renegade-2014-2025-electrique/</loc></url>
   <url><loc>https://carspitch.app/es/coche/kgm-rexton-2017-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/land-rover-range-rover-evoque-2019-present-l551-electrique/</loc></url>
   <url><loc>https://carspitch.app/es/coche/tesla-model-y-2024-2025-electrique/</loc></url>
   <url><loc>https://carspitch.app/es/coche/toyota-c-hr-2023-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/es/coche/toyota-gr-yaris-2024-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/es/coche/subaru-wrx-2022-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/es/coche/toyota-c-hr-2023-present-hybride/</loc></url>
   <url><loc>https://carspitch.app/es/coche/volkswagen-passat-2023-2025/</loc></url>
@@ -8519,7 +8409,6 @@
   <url><loc>https://carspitch.app/it/marca/renault/</loc></url>
   <url><loc>https://carspitch.app/it/marca/opel/</loc></url>
   <url><loc>https://carspitch.app/it/marca/nissan/</loc></url>
-  <url><loc>https://carspitch.app/it/marca/lexus/</loc></url>
   <url><loc>https://carspitch.app/it/marca/bmw/</loc></url>
   <url><loc>https://carspitch.app/it/marca/mercedes/</loc></url>
   <url><loc>https://carspitch.app/it/marca/ford/</loc></url>
@@ -8550,6 +8439,7 @@
   <url><loc>https://carspitch.app/it/marca/vauxhall/</loc></url>
   <url><loc>https://carspitch.app/it/marca/dacia/</loc></url>
   <url><loc>https://carspitch.app/it/marca/jaguar/</loc></url>
+  <url><loc>https://carspitch.app/it/marca/lexus/</loc></url>
   <url><loc>https://carspitch.app/it/marca/porsche/</loc></url>
   <url><loc>https://carspitch.app/it/marca/abarth/</loc></url>
   <url><loc>https://carspitch.app/it/marca/buick/</loc></url>
@@ -8578,7 +8468,6 @@
   <url><loc>https://carspitch.app/it/auto/renault-scenic-2003-2009-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/mazda-mazda3-2009-2013-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/audi-e-tron-2019-2023-electrique/</loc></url>
-  <url><loc>https://carspitch.app/it/auto/lexus-ux-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/audi-q2-2016-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/chevrolet-colorado-2023-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/bmw-x7-2022-2025-hybride/</loc></url>
@@ -8799,7 +8688,6 @@
   <url><loc>https://carspitch.app/it/auto/mercedes-slk-1996-2004-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/renault-r5-e-tech-2024-present-electrique/</loc></url>
   <url><loc>https://carspitch.app/it/auto/volvo-c40-recharge-2021-2023-electrique/</loc></url>
-  <url><loc>https://carspitch.app/it/auto/honda-jazz-2008-2015-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/mercedes-classe-e-2002-2009-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/suzuki-s-cross-2022-2025-hybride/</loc></url>
   <url><loc>https://carspitch.app/it/auto/honda-nsx-1990-2005-essence/</loc></url>
@@ -8876,7 +8764,6 @@
   <url><loc>https://carspitch.app/it/auto/alfa-romeo-giulietta-2010-2014-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/audi-a3-2020-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/alfa-romeo-mito-2008-2018-diesel/</loc></url>
-  <url><loc>https://carspitch.app/it/auto/alpine-a110-2017-2021-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/bmw-serie-2-2021-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/mg-hs-2018-2021-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/mg-marvel-r-2021-2025-diesel/</loc></url>
@@ -8885,7 +8772,6 @@
   <url><loc>https://carspitch.app/it/auto/isuzu-d-max-2020-2024-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/fiat-punto-2009-2012-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/tesla-model-x-2021-2025-electrique/</loc></url>
-  <url><loc>https://carspitch.app/it/auto/genesis-gv60-2022-2024-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/alfa-romeo-stelvio-2022-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/kgm-musso-2018-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/kgm-torres-2022-present-essence/</loc></url>
@@ -8905,7 +8791,6 @@
   <url><loc>https://carspitch.app/it/auto/ford-c-max-2003-2010-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/lexus-ux-2018-2022-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/mercedes-classe-a-2018-2025-diesel/</loc></url>
-  <url><loc>https://carspitch.app/it/auto/lexus-es-2018-2021-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/citroen-c4-cactus-2014-2018-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/volkswagen-id2-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/toyota-hilux-2015-2020-essence/</loc></url>
@@ -9152,7 +9037,6 @@
   <url><loc>https://carspitch.app/it/auto/ford-s-max-2006-2015-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/genesis-g70-2018-2021-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/genesis-g70-2018-2021-essence/</loc></url>
-  <url><loc>https://carspitch.app/it/auto/genesis-gv60-2024-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/ford-s-max-2015-2024-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/ford-s-max-2015-2024-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/ford-s-max-2006-2015-essence/</loc></url>
@@ -9773,7 +9657,6 @@
   <url><loc>https://carspitch.app/it/auto/skoda-scala-2018-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/skoda-yeti-2009-2013-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/skoda-yeti-2013-2017-essence/</loc></url>
-  <url><loc>https://carspitch.app/it/auto/smart-3-2023-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/smart-fortwo-2007-2014-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/smart-fortwo-2014-2019-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/nissan-kicks-2023-2025-essence/</loc></url>
@@ -9794,7 +9677,6 @@
   <url><loc>https://carspitch.app/it/auto/subaru-forester-2013-2018-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/subaru-forester-2018-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/subaru-legacy-2020-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/it/auto/subaru-outback-2020-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/subaru-xv-2012-2017-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/suzuki-alto-2002-2008-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/subaru-outback-2009-2014-diesel/</loc></url>
@@ -10049,7 +9931,6 @@
   <url><loc>https://carspitch.app/it/auto/volvo-v60-2010-2018-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/volvo-v60-2010-2018-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/volvo-xc40-2017-2022-essence/</loc></url>
-  <url><loc>https://carspitch.app/it/auto/volvo-xc40-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/volkswagen-touareg-2018-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/volkswagen-touran-2003-2010-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/volvo-v90-2016-2025-essence/</loc></url>
@@ -10063,7 +9944,6 @@
   <url><loc>https://carspitch.app/it/auto/volvo-xc90-2014-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/volvo-xc90-2014-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/volvo-xc90-2002-2014-essence/</loc></url>
-  <url><loc>https://carspitch.app/it/auto/alpine-a110-2021-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/audi-q8-2023-2025-hybride/</loc></url>
   <url><loc>https://carspitch.app/it/auto/bmw-serie-5-2023-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/audi-tt-1998-2006-diesel/</loc></url>
@@ -10076,22 +9956,17 @@
   <url><loc>https://carspitch.app/it/auto/citroen-c3-2024-present-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/citroen-c5-aircross-2024-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/citroen-c5-x-2022-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/it/auto/chevrolet-silverado-1500-2014-2018-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/cupra-terramar-2024-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/fiat-panda-2021-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/dacia-duster-2023-2025-diesel/</loc></url>
-  <url><loc>https://carspitch.app/it/auto/ford-f-150-2009-2014-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/ford-f-150-2021-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/ford-ranger-2022-2025-diesel/</loc></url>
-  <url><loc>https://carspitch.app/it/auto/genesis-gv60-2024-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/ford-f-150-2004-2008-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/ford-ranger-2022-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/genesis-g70-2021-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/genesis-gv70-2024-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/ford-mustang-2024-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/it/auto/genesis-gv60-2022-2024-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/honda-e-2019-2024-diesel/</loc></url>
-  <url><loc>https://carspitch.app/it/auto/honda-jazz-2001-2008-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/honda-zr-v-2022-present-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/gmc-canyon-2023-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/isuzu-d-max-2024-2025-essence/</loc></url>
@@ -10107,7 +9982,6 @@
   <url><loc>https://carspitch.app/it/auto/mazda-cx-60-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/mg-mg5-2020-2022-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/mg-mg5-2022-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/it/auto/mini-mini-2023-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/mercedes-glc-2022-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/mercedes-glc-2022-present-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/mg-zs-2024-present-essence/</loc></url>
@@ -10115,14 +9989,11 @@
   <url><loc>https://carspitch.app/it/auto/mercedes-eqe-2024-2025-electrique/</loc></url>
   <url><loc>https://carspitch.app/it/auto/mitsubishi-asx-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/mini-countryman-2024-present-essence/</loc></url>
-  <url><loc>https://carspitch.app/it/auto/mitsubishi-outlander-2006-2012-hybride/</loc></url>
   <url><loc>https://carspitch.app/it/auto/nissan-x-trail-2022-2025-hybride/</loc></url>
   <url><loc>https://carspitch.app/it/auto/mg-marvel-r-2021-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/mini-countryman-2024-present-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/nissan-juke-2019-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/mitsubishi-asx-2022-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/it/auto/skoda-citigo-2011-2019-diesel/</loc></url>
-  <url><loc>https://carspitch.app/it/auto/smart-1-2022-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/subaru-crosstrek-2024-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/suzuki-swift-2024-present-hybride/</loc></url>
   <url><loc>https://carspitch.app/it/auto/peugeot-408-2022-2025-hybride/</loc></url>
@@ -10132,7 +10003,6 @@
   <url><loc>https://carspitch.app/it/auto/skoda-fabia-2021-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/peugeot-5008-2024-present-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/skoda-fabia-2021-present-essence/</loc></url>
-  <url><loc>https://carspitch.app/it/auto/smart-3-2023-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/suzuki-s-cross-2022-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/skoda-kodiaq-2024-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/tesla-model-x-2021-2025-essence/</loc></url>
@@ -10174,13 +10044,11 @@
   <url><loc>https://carspitch.app/it/auto/rivian-r1t-2022-2025-electrique/</loc></url>
   <url><loc>https://carspitch.app/it/auto/toyota-sienna-2021-2025-hybride/</loc></url>
   <url><loc>https://carspitch.app/it/auto/toyota-sequoia-2023-2025-hybride/</loc></url>
-  <url><loc>https://carspitch.app/it/auto/lexus-es-2021-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/jeep-renegade-2014-2025-electrique/</loc></url>
   <url><loc>https://carspitch.app/it/auto/kgm-rexton-2017-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/land-rover-range-rover-evoque-2019-present-l551-electrique/</loc></url>
   <url><loc>https://carspitch.app/it/auto/tesla-model-y-2024-2025-electrique/</loc></url>
   <url><loc>https://carspitch.app/it/auto/toyota-c-hr-2023-2025-essence/</loc></url>
-  <url><loc>https://carspitch.app/it/auto/toyota-gr-yaris-2024-2025-diesel/</loc></url>
   <url><loc>https://carspitch.app/it/auto/subaru-wrx-2022-2025-essence/</loc></url>
   <url><loc>https://carspitch.app/it/auto/toyota-c-hr-2023-present-hybride/</loc></url>
   <url><loc>https://carspitch.app/it/auto/volkswagen-passat-2023-2025/</loc></url>
@@ -10245,7 +10113,6 @@
   <url><loc>https://carspitch.app/fr/comparer/ford-mondeo-vs-nissan-altima/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/ford-s-max-vs-volkswagen-sharan/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/genesis-g70-vs-volvo-s60/</loc></url>
-  <url><loc>https://carspitch.app/fr/comparer/genesis-gv60-vs-polestar-polestar-4/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/honda-cr-v-vs-toyota-rav4/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/honda-pilot-vs-hyundai-palisade/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/hyundai-i10-vs-peugeot-107/</loc></url>
@@ -10264,17 +10131,14 @@
   <url><loc>https://carspitch.app/fr/comparer/mazda-cx-5-vs-subaru-forester/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/mazda-mx-30-vs-mg-zs-ev/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/mg-mg5-vs-nissan-leaf/</loc></url>
-  <url><loc>https://carspitch.app/fr/comparer/mg-zs-ev-vs-smart-1/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/nissan-kicks-vs-subaru-crosstrek/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/porsche-macan-vs-tesla-model-y/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/seat-alhambra-vs-volkswagen-sharan/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/skoda-citigo-vs-volkswagen-up/</loc></url>
-  <url><loc>https://carspitch.app/fr/comparer/tesla-model-y-vs-volvo-xc40/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/toyota-c-hr-vs-toyota-yaris-cross/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/toyota-corolla-vs-toyota-prius/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/volkswagen-id-5-vs-volvo-c40-recharge/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/alfa-romeo-stelvio-vs-porsche-macan/</loc></url>
-  <url><loc>https://carspitch.app/fr/comparer/alpine-a110-vs-porsche-718-cayman/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/audi-e-tron-vs-tesla-model-x/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/audi-q7-vs-mercedes-gle/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/audi-tt-vs-volkswagen-scirocco/</loc></url>
@@ -10292,7 +10156,7 @@
   <url><loc>https://carspitch.app/fr/comparer/ford-mustang-vs-polestar-polestar-4/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/ford-mustang-vs-skoda-enyaq/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/ford-puma-vs-kia-stonic/</loc></url>
-  <url><loc>https://carspitch.app/fr/comparer/genesis-gv60-vs-mercedes-eqa/</loc></url>
+  <url><loc>https://carspitch.app/fr/comparer/honda-civic-vs-toyota-gr-yaris/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/honda-prelude-vs-toyota-celica/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/hyundai-ioniq-5-vs-skoda-enyaq/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/hyundai-kona-vs-kia-niro/</loc></url>
@@ -10325,7 +10189,6 @@
   <url><loc>https://carspitch.app/fr/comparer/bmw-x1-vs-mercedes-glb/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/bmw-x1-vs-volvo-xc40/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/byd-atto-3-vs-kia-niro/</loc></url>
-  <url><loc>https://carspitch.app/fr/comparer/byd-atto-3-vs-smart-3/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/byd-seal-vs-tesla-model-y/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/chevrolet-blazer-vs-nissan-murano/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/chevrolet-colorado-vs-mitsubishi-triton/</loc></url>
@@ -10410,7 +10273,6 @@
   <url><loc>https://carspitch.app/fr/comparer/ford-s-max-vs-peugeot-5008/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/honda-accord-vs-mazda-mazda6/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/honda-civic-vs-kia-rio/</loc></url>
-  <url><loc>https://carspitch.app/fr/comparer/honda-civic-vs-toyota-gr-yaris/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/honda-hr-v-vs-toyota-corolla/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/honda-hr-v-vs-volkswagen-t-cross/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/honda-jazz-vs-suzuki-baleno/</loc></url>
@@ -10434,7 +10296,6 @@
   <url><loc>https://carspitch.app/fr/comparer/mazda-cx-30-vs-mitsubishi-asx/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/mazda-cx-60-vs-peugeot-5008/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/mazda-mazda6-vs-renault-laguna/</loc></url>
-  <url><loc>https://carspitch.app/fr/comparer/mini-countryman-vs-smart-1/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/mini-countryman-vs-volvo-xc40/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/nissan-frontier-vs-toyota-hilux/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/nissan-patrol-vs-toyota-land-cruiser-prado/</loc></url>
@@ -10459,7 +10320,6 @@
   <url><loc>https://carspitch.app/fr/comparer/bmw-x3-vs-lexus-nx/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/byd-atto-3-vs-jeep-avenger/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/byd-atto-3-vs-mazda-mx-30/</loc></url>
-  <url><loc>https://carspitch.app/fr/comparer/byd-atto-3-vs-smart-1/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/chevrolet-equinox-vs-kia-carens/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/chevrolet-equinox-vs-mitsubishi-outlander/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/chevrolet-equinox-vs-volvo-ex30/</loc></url>
@@ -10513,6 +10373,14 @@
   <url><loc>https://carspitch.app/fr/comparer/mercedes-classe-g-vs-nissan-patrol/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/mg-marvel-r-vs-mg-zs-ev/</loc></url>
   <url><loc>https://carspitch.app/fr/comparer/mg-marvel-r-vs-volkswagen-id-4/</loc></url>
+  <url><loc>https://carspitch.app/fr/comparer/mg-zs-ev-vs-volvo-ex30/</loc></url>
+  <url><loc>https://carspitch.app/fr/comparer/mg-zs-vs-seat-arona/</loc></url>
+  <url><loc>https://carspitch.app/fr/comparer/mitsubishi-outlander-vs-toyota-rav4/</loc></url>
+  <url><loc>https://carspitch.app/fr/comparer/nissan-patrol-vs-toyota-highlander/</loc></url>
+  <url><loc>https://carspitch.app/fr/comparer/nissan-patrol-vs-toyota-land-cruiser/</loc></url>
+  <url><loc>https://carspitch.app/fr/comparer/nissan-x-trail-vs-renault-espace/</loc></url>
+  <url><loc>https://carspitch.app/fr/comparer/peugeot-108-vs-skoda-citigo/</loc></url>
+  <url><loc>https://carspitch.app/fr/comparer/peugeot-108-vs-volkswagen-up/</loc></url>
   <url><loc>https://carspitch.app/en/compare/</loc></url>
   <url><loc>https://carspitch.app/en/compare/audi-a8-vs-bmw-serie-7/</loc></url>
   <url><loc>https://carspitch.app/en/compare/audi-q3-vs-cupra-terramar/</loc></url>
@@ -10546,7 +10414,6 @@
   <url><loc>https://carspitch.app/en/compare/ford-mondeo-vs-nissan-altima/</loc></url>
   <url><loc>https://carspitch.app/en/compare/ford-s-max-vs-volkswagen-sharan/</loc></url>
   <url><loc>https://carspitch.app/en/compare/genesis-g70-vs-volvo-s60/</loc></url>
-  <url><loc>https://carspitch.app/en/compare/genesis-gv60-vs-polestar-polestar-4/</loc></url>
   <url><loc>https://carspitch.app/en/compare/honda-cr-v-vs-toyota-rav4/</loc></url>
   <url><loc>https://carspitch.app/en/compare/honda-pilot-vs-hyundai-palisade/</loc></url>
   <url><loc>https://carspitch.app/en/compare/hyundai-i10-vs-peugeot-107/</loc></url>
@@ -10565,17 +10432,14 @@
   <url><loc>https://carspitch.app/en/compare/mazda-cx-5-vs-subaru-forester/</loc></url>
   <url><loc>https://carspitch.app/en/compare/mazda-mx-30-vs-mg-zs-ev/</loc></url>
   <url><loc>https://carspitch.app/en/compare/mg-mg5-vs-nissan-leaf/</loc></url>
-  <url><loc>https://carspitch.app/en/compare/mg-zs-ev-vs-smart-1/</loc></url>
   <url><loc>https://carspitch.app/en/compare/nissan-kicks-vs-subaru-crosstrek/</loc></url>
   <url><loc>https://carspitch.app/en/compare/porsche-macan-vs-tesla-model-y/</loc></url>
   <url><loc>https://carspitch.app/en/compare/seat-alhambra-vs-volkswagen-sharan/</loc></url>
   <url><loc>https://carspitch.app/en/compare/skoda-citigo-vs-volkswagen-up/</loc></url>
-  <url><loc>https://carspitch.app/en/compare/tesla-model-y-vs-volvo-xc40/</loc></url>
   <url><loc>https://carspitch.app/en/compare/toyota-c-hr-vs-toyota-yaris-cross/</loc></url>
   <url><loc>https://carspitch.app/en/compare/toyota-corolla-vs-toyota-prius/</loc></url>
   <url><loc>https://carspitch.app/en/compare/volkswagen-id-5-vs-volvo-c40-recharge/</loc></url>
   <url><loc>https://carspitch.app/en/compare/alfa-romeo-stelvio-vs-porsche-macan/</loc></url>
-  <url><loc>https://carspitch.app/en/compare/alpine-a110-vs-porsche-718-cayman/</loc></url>
   <url><loc>https://carspitch.app/en/compare/audi-e-tron-vs-tesla-model-x/</loc></url>
   <url><loc>https://carspitch.app/en/compare/audi-q7-vs-mercedes-gle/</loc></url>
   <url><loc>https://carspitch.app/en/compare/audi-tt-vs-volkswagen-scirocco/</loc></url>
@@ -10593,7 +10457,7 @@
   <url><loc>https://carspitch.app/en/compare/ford-mustang-vs-polestar-polestar-4/</loc></url>
   <url><loc>https://carspitch.app/en/compare/ford-mustang-vs-skoda-enyaq/</loc></url>
   <url><loc>https://carspitch.app/en/compare/ford-puma-vs-kia-stonic/</loc></url>
-  <url><loc>https://carspitch.app/en/compare/genesis-gv60-vs-mercedes-eqa/</loc></url>
+  <url><loc>https://carspitch.app/en/compare/honda-civic-vs-toyota-gr-yaris/</loc></url>
   <url><loc>https://carspitch.app/en/compare/honda-prelude-vs-toyota-celica/</loc></url>
   <url><loc>https://carspitch.app/en/compare/hyundai-ioniq-5-vs-skoda-enyaq/</loc></url>
   <url><loc>https://carspitch.app/en/compare/hyundai-kona-vs-kia-niro/</loc></url>
@@ -10626,7 +10490,6 @@
   <url><loc>https://carspitch.app/en/compare/bmw-x1-vs-mercedes-glb/</loc></url>
   <url><loc>https://carspitch.app/en/compare/bmw-x1-vs-volvo-xc40/</loc></url>
   <url><loc>https://carspitch.app/en/compare/byd-atto-3-vs-kia-niro/</loc></url>
-  <url><loc>https://carspitch.app/en/compare/byd-atto-3-vs-smart-3/</loc></url>
   <url><loc>https://carspitch.app/en/compare/byd-seal-vs-tesla-model-y/</loc></url>
   <url><loc>https://carspitch.app/en/compare/chevrolet-blazer-vs-nissan-murano/</loc></url>
   <url><loc>https://carspitch.app/en/compare/chevrolet-colorado-vs-mitsubishi-triton/</loc></url>
@@ -10711,7 +10574,6 @@
   <url><loc>https://carspitch.app/en/compare/ford-s-max-vs-peugeot-5008/</loc></url>
   <url><loc>https://carspitch.app/en/compare/honda-accord-vs-mazda-mazda6/</loc></url>
   <url><loc>https://carspitch.app/en/compare/honda-civic-vs-kia-rio/</loc></url>
-  <url><loc>https://carspitch.app/en/compare/honda-civic-vs-toyota-gr-yaris/</loc></url>
   <url><loc>https://carspitch.app/en/compare/honda-hr-v-vs-toyota-corolla/</loc></url>
   <url><loc>https://carspitch.app/en/compare/honda-hr-v-vs-volkswagen-t-cross/</loc></url>
   <url><loc>https://carspitch.app/en/compare/honda-jazz-vs-suzuki-baleno/</loc></url>
@@ -10735,7 +10597,6 @@
   <url><loc>https://carspitch.app/en/compare/mazda-cx-30-vs-mitsubishi-asx/</loc></url>
   <url><loc>https://carspitch.app/en/compare/mazda-cx-60-vs-peugeot-5008/</loc></url>
   <url><loc>https://carspitch.app/en/compare/mazda-mazda6-vs-renault-laguna/</loc></url>
-  <url><loc>https://carspitch.app/en/compare/mini-countryman-vs-smart-1/</loc></url>
   <url><loc>https://carspitch.app/en/compare/mini-countryman-vs-volvo-xc40/</loc></url>
   <url><loc>https://carspitch.app/en/compare/nissan-frontier-vs-toyota-hilux/</loc></url>
   <url><loc>https://carspitch.app/en/compare/nissan-patrol-vs-toyota-land-cruiser-prado/</loc></url>
@@ -10760,7 +10621,6 @@
   <url><loc>https://carspitch.app/en/compare/bmw-x3-vs-lexus-nx/</loc></url>
   <url><loc>https://carspitch.app/en/compare/byd-atto-3-vs-jeep-avenger/</loc></url>
   <url><loc>https://carspitch.app/en/compare/byd-atto-3-vs-mazda-mx-30/</loc></url>
-  <url><loc>https://carspitch.app/en/compare/byd-atto-3-vs-smart-1/</loc></url>
   <url><loc>https://carspitch.app/en/compare/chevrolet-equinox-vs-kia-carens/</loc></url>
   <url><loc>https://carspitch.app/en/compare/chevrolet-equinox-vs-mitsubishi-outlander/</loc></url>
   <url><loc>https://carspitch.app/en/compare/chevrolet-equinox-vs-volvo-ex30/</loc></url>
@@ -10814,6 +10674,14 @@
   <url><loc>https://carspitch.app/en/compare/mercedes-classe-g-vs-nissan-patrol/</loc></url>
   <url><loc>https://carspitch.app/en/compare/mg-marvel-r-vs-mg-zs-ev/</loc></url>
   <url><loc>https://carspitch.app/en/compare/mg-marvel-r-vs-volkswagen-id-4/</loc></url>
+  <url><loc>https://carspitch.app/en/compare/mg-zs-ev-vs-volvo-ex30/</loc></url>
+  <url><loc>https://carspitch.app/en/compare/mg-zs-vs-seat-arona/</loc></url>
+  <url><loc>https://carspitch.app/en/compare/mitsubishi-outlander-vs-toyota-rav4/</loc></url>
+  <url><loc>https://carspitch.app/en/compare/nissan-patrol-vs-toyota-highlander/</loc></url>
+  <url><loc>https://carspitch.app/en/compare/nissan-patrol-vs-toyota-land-cruiser/</loc></url>
+  <url><loc>https://carspitch.app/en/compare/nissan-x-trail-vs-renault-espace/</loc></url>
+  <url><loc>https://carspitch.app/en/compare/peugeot-108-vs-skoda-citigo/</loc></url>
+  <url><loc>https://carspitch.app/en/compare/peugeot-108-vs-volkswagen-up/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/audi-a8-vs-bmw-serie-7/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/audi-q3-vs-cupra-terramar/</loc></url>
@@ -10847,7 +10715,6 @@
   <url><loc>https://carspitch.app/de/vergleich/ford-mondeo-vs-nissan-altima/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/ford-s-max-vs-volkswagen-sharan/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/genesis-g70-vs-volvo-s60/</loc></url>
-  <url><loc>https://carspitch.app/de/vergleich/genesis-gv60-vs-polestar-polestar-4/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/honda-cr-v-vs-toyota-rav4/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/honda-pilot-vs-hyundai-palisade/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/hyundai-i10-vs-peugeot-107/</loc></url>
@@ -10866,17 +10733,14 @@
   <url><loc>https://carspitch.app/de/vergleich/mazda-cx-5-vs-subaru-forester/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/mazda-mx-30-vs-mg-zs-ev/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/mg-mg5-vs-nissan-leaf/</loc></url>
-  <url><loc>https://carspitch.app/de/vergleich/mg-zs-ev-vs-smart-1/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/nissan-kicks-vs-subaru-crosstrek/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/porsche-macan-vs-tesla-model-y/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/seat-alhambra-vs-volkswagen-sharan/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/skoda-citigo-vs-volkswagen-up/</loc></url>
-  <url><loc>https://carspitch.app/de/vergleich/tesla-model-y-vs-volvo-xc40/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/toyota-c-hr-vs-toyota-yaris-cross/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/toyota-corolla-vs-toyota-prius/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/volkswagen-id-5-vs-volvo-c40-recharge/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/alfa-romeo-stelvio-vs-porsche-macan/</loc></url>
-  <url><loc>https://carspitch.app/de/vergleich/alpine-a110-vs-porsche-718-cayman/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/audi-e-tron-vs-tesla-model-x/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/audi-q7-vs-mercedes-gle/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/audi-tt-vs-volkswagen-scirocco/</loc></url>
@@ -10894,7 +10758,7 @@
   <url><loc>https://carspitch.app/de/vergleich/ford-mustang-vs-polestar-polestar-4/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/ford-mustang-vs-skoda-enyaq/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/ford-puma-vs-kia-stonic/</loc></url>
-  <url><loc>https://carspitch.app/de/vergleich/genesis-gv60-vs-mercedes-eqa/</loc></url>
+  <url><loc>https://carspitch.app/de/vergleich/honda-civic-vs-toyota-gr-yaris/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/honda-prelude-vs-toyota-celica/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/hyundai-ioniq-5-vs-skoda-enyaq/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/hyundai-kona-vs-kia-niro/</loc></url>
@@ -10927,7 +10791,6 @@
   <url><loc>https://carspitch.app/de/vergleich/bmw-x1-vs-mercedes-glb/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/bmw-x1-vs-volvo-xc40/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/byd-atto-3-vs-kia-niro/</loc></url>
-  <url><loc>https://carspitch.app/de/vergleich/byd-atto-3-vs-smart-3/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/byd-seal-vs-tesla-model-y/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/chevrolet-blazer-vs-nissan-murano/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/chevrolet-colorado-vs-mitsubishi-triton/</loc></url>
@@ -11012,7 +10875,6 @@
   <url><loc>https://carspitch.app/de/vergleich/ford-s-max-vs-peugeot-5008/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/honda-accord-vs-mazda-mazda6/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/honda-civic-vs-kia-rio/</loc></url>
-  <url><loc>https://carspitch.app/de/vergleich/honda-civic-vs-toyota-gr-yaris/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/honda-hr-v-vs-toyota-corolla/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/honda-hr-v-vs-volkswagen-t-cross/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/honda-jazz-vs-suzuki-baleno/</loc></url>
@@ -11036,7 +10898,6 @@
   <url><loc>https://carspitch.app/de/vergleich/mazda-cx-30-vs-mitsubishi-asx/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/mazda-cx-60-vs-peugeot-5008/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/mazda-mazda6-vs-renault-laguna/</loc></url>
-  <url><loc>https://carspitch.app/de/vergleich/mini-countryman-vs-smart-1/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/mini-countryman-vs-volvo-xc40/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/nissan-frontier-vs-toyota-hilux/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/nissan-patrol-vs-toyota-land-cruiser-prado/</loc></url>
@@ -11061,7 +10922,6 @@
   <url><loc>https://carspitch.app/de/vergleich/bmw-x3-vs-lexus-nx/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/byd-atto-3-vs-jeep-avenger/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/byd-atto-3-vs-mazda-mx-30/</loc></url>
-  <url><loc>https://carspitch.app/de/vergleich/byd-atto-3-vs-smart-1/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/chevrolet-equinox-vs-kia-carens/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/chevrolet-equinox-vs-mitsubishi-outlander/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/chevrolet-equinox-vs-volvo-ex30/</loc></url>
@@ -11115,6 +10975,14 @@
   <url><loc>https://carspitch.app/de/vergleich/mercedes-classe-g-vs-nissan-patrol/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/mg-marvel-r-vs-mg-zs-ev/</loc></url>
   <url><loc>https://carspitch.app/de/vergleich/mg-marvel-r-vs-volkswagen-id-4/</loc></url>
+  <url><loc>https://carspitch.app/de/vergleich/mg-zs-ev-vs-volvo-ex30/</loc></url>
+  <url><loc>https://carspitch.app/de/vergleich/mg-zs-vs-seat-arona/</loc></url>
+  <url><loc>https://carspitch.app/de/vergleich/mitsubishi-outlander-vs-toyota-rav4/</loc></url>
+  <url><loc>https://carspitch.app/de/vergleich/nissan-patrol-vs-toyota-highlander/</loc></url>
+  <url><loc>https://carspitch.app/de/vergleich/nissan-patrol-vs-toyota-land-cruiser/</loc></url>
+  <url><loc>https://carspitch.app/de/vergleich/nissan-x-trail-vs-renault-espace/</loc></url>
+  <url><loc>https://carspitch.app/de/vergleich/peugeot-108-vs-skoda-citigo/</loc></url>
+  <url><loc>https://carspitch.app/de/vergleich/peugeot-108-vs-volkswagen-up/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/audi-a8-vs-bmw-serie-7/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/audi-q3-vs-cupra-terramar/</loc></url>
@@ -11148,7 +11016,6 @@
   <url><loc>https://carspitch.app/nl/vergelijken/ford-mondeo-vs-nissan-altima/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/ford-s-max-vs-volkswagen-sharan/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/genesis-g70-vs-volvo-s60/</loc></url>
-  <url><loc>https://carspitch.app/nl/vergelijken/genesis-gv60-vs-polestar-polestar-4/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/honda-cr-v-vs-toyota-rav4/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/honda-pilot-vs-hyundai-palisade/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/hyundai-i10-vs-peugeot-107/</loc></url>
@@ -11167,17 +11034,14 @@
   <url><loc>https://carspitch.app/nl/vergelijken/mazda-cx-5-vs-subaru-forester/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/mazda-mx-30-vs-mg-zs-ev/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/mg-mg5-vs-nissan-leaf/</loc></url>
-  <url><loc>https://carspitch.app/nl/vergelijken/mg-zs-ev-vs-smart-1/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/nissan-kicks-vs-subaru-crosstrek/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/porsche-macan-vs-tesla-model-y/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/seat-alhambra-vs-volkswagen-sharan/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/skoda-citigo-vs-volkswagen-up/</loc></url>
-  <url><loc>https://carspitch.app/nl/vergelijken/tesla-model-y-vs-volvo-xc40/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/toyota-c-hr-vs-toyota-yaris-cross/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/toyota-corolla-vs-toyota-prius/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/volkswagen-id-5-vs-volvo-c40-recharge/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/alfa-romeo-stelvio-vs-porsche-macan/</loc></url>
-  <url><loc>https://carspitch.app/nl/vergelijken/alpine-a110-vs-porsche-718-cayman/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/audi-e-tron-vs-tesla-model-x/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/audi-q7-vs-mercedes-gle/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/audi-tt-vs-volkswagen-scirocco/</loc></url>
@@ -11195,7 +11059,7 @@
   <url><loc>https://carspitch.app/nl/vergelijken/ford-mustang-vs-polestar-polestar-4/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/ford-mustang-vs-skoda-enyaq/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/ford-puma-vs-kia-stonic/</loc></url>
-  <url><loc>https://carspitch.app/nl/vergelijken/genesis-gv60-vs-mercedes-eqa/</loc></url>
+  <url><loc>https://carspitch.app/nl/vergelijken/honda-civic-vs-toyota-gr-yaris/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/honda-prelude-vs-toyota-celica/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/hyundai-ioniq-5-vs-skoda-enyaq/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/hyundai-kona-vs-kia-niro/</loc></url>
@@ -11228,7 +11092,6 @@
   <url><loc>https://carspitch.app/nl/vergelijken/bmw-x1-vs-mercedes-glb/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/bmw-x1-vs-volvo-xc40/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/byd-atto-3-vs-kia-niro/</loc></url>
-  <url><loc>https://carspitch.app/nl/vergelijken/byd-atto-3-vs-smart-3/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/byd-seal-vs-tesla-model-y/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/chevrolet-blazer-vs-nissan-murano/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/chevrolet-colorado-vs-mitsubishi-triton/</loc></url>
@@ -11313,7 +11176,6 @@
   <url><loc>https://carspitch.app/nl/vergelijken/ford-s-max-vs-peugeot-5008/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/honda-accord-vs-mazda-mazda6/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/honda-civic-vs-kia-rio/</loc></url>
-  <url><loc>https://carspitch.app/nl/vergelijken/honda-civic-vs-toyota-gr-yaris/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/honda-hr-v-vs-toyota-corolla/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/honda-hr-v-vs-volkswagen-t-cross/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/honda-jazz-vs-suzuki-baleno/</loc></url>
@@ -11337,7 +11199,6 @@
   <url><loc>https://carspitch.app/nl/vergelijken/mazda-cx-30-vs-mitsubishi-asx/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/mazda-cx-60-vs-peugeot-5008/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/mazda-mazda6-vs-renault-laguna/</loc></url>
-  <url><loc>https://carspitch.app/nl/vergelijken/mini-countryman-vs-smart-1/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/mini-countryman-vs-volvo-xc40/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/nissan-frontier-vs-toyota-hilux/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/nissan-patrol-vs-toyota-land-cruiser-prado/</loc></url>
@@ -11362,7 +11223,6 @@
   <url><loc>https://carspitch.app/nl/vergelijken/bmw-x3-vs-lexus-nx/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/byd-atto-3-vs-jeep-avenger/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/byd-atto-3-vs-mazda-mx-30/</loc></url>
-  <url><loc>https://carspitch.app/nl/vergelijken/byd-atto-3-vs-smart-1/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/chevrolet-equinox-vs-kia-carens/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/chevrolet-equinox-vs-mitsubishi-outlander/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/chevrolet-equinox-vs-volvo-ex30/</loc></url>
@@ -11416,6 +11276,14 @@
   <url><loc>https://carspitch.app/nl/vergelijken/mercedes-classe-g-vs-nissan-patrol/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/mg-marvel-r-vs-mg-zs-ev/</loc></url>
   <url><loc>https://carspitch.app/nl/vergelijken/mg-marvel-r-vs-volkswagen-id-4/</loc></url>
+  <url><loc>https://carspitch.app/nl/vergelijken/mg-zs-ev-vs-volvo-ex30/</loc></url>
+  <url><loc>https://carspitch.app/nl/vergelijken/mg-zs-vs-seat-arona/</loc></url>
+  <url><loc>https://carspitch.app/nl/vergelijken/mitsubishi-outlander-vs-toyota-rav4/</loc></url>
+  <url><loc>https://carspitch.app/nl/vergelijken/nissan-patrol-vs-toyota-highlander/</loc></url>
+  <url><loc>https://carspitch.app/nl/vergelijken/nissan-patrol-vs-toyota-land-cruiser/</loc></url>
+  <url><loc>https://carspitch.app/nl/vergelijken/nissan-x-trail-vs-renault-espace/</loc></url>
+  <url><loc>https://carspitch.app/nl/vergelijken/peugeot-108-vs-skoda-citigo/</loc></url>
+  <url><loc>https://carspitch.app/nl/vergelijken/peugeot-108-vs-volkswagen-up/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/audi-a8-vs-bmw-serie-7/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/audi-q3-vs-cupra-terramar/</loc></url>
@@ -11449,7 +11317,6 @@
   <url><loc>https://carspitch.app/es/comparar/ford-mondeo-vs-nissan-altima/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/ford-s-max-vs-volkswagen-sharan/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/genesis-g70-vs-volvo-s60/</loc></url>
-  <url><loc>https://carspitch.app/es/comparar/genesis-gv60-vs-polestar-polestar-4/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/honda-cr-v-vs-toyota-rav4/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/honda-pilot-vs-hyundai-palisade/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/hyundai-i10-vs-peugeot-107/</loc></url>
@@ -11468,17 +11335,14 @@
   <url><loc>https://carspitch.app/es/comparar/mazda-cx-5-vs-subaru-forester/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/mazda-mx-30-vs-mg-zs-ev/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/mg-mg5-vs-nissan-leaf/</loc></url>
-  <url><loc>https://carspitch.app/es/comparar/mg-zs-ev-vs-smart-1/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/nissan-kicks-vs-subaru-crosstrek/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/porsche-macan-vs-tesla-model-y/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/seat-alhambra-vs-volkswagen-sharan/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/skoda-citigo-vs-volkswagen-up/</loc></url>
-  <url><loc>https://carspitch.app/es/comparar/tesla-model-y-vs-volvo-xc40/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/toyota-c-hr-vs-toyota-yaris-cross/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/toyota-corolla-vs-toyota-prius/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/volkswagen-id-5-vs-volvo-c40-recharge/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/alfa-romeo-stelvio-vs-porsche-macan/</loc></url>
-  <url><loc>https://carspitch.app/es/comparar/alpine-a110-vs-porsche-718-cayman/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/audi-e-tron-vs-tesla-model-x/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/audi-q7-vs-mercedes-gle/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/audi-tt-vs-volkswagen-scirocco/</loc></url>
@@ -11496,7 +11360,7 @@
   <url><loc>https://carspitch.app/es/comparar/ford-mustang-vs-polestar-polestar-4/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/ford-mustang-vs-skoda-enyaq/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/ford-puma-vs-kia-stonic/</loc></url>
-  <url><loc>https://carspitch.app/es/comparar/genesis-gv60-vs-mercedes-eqa/</loc></url>
+  <url><loc>https://carspitch.app/es/comparar/honda-civic-vs-toyota-gr-yaris/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/honda-prelude-vs-toyota-celica/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/hyundai-ioniq-5-vs-skoda-enyaq/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/hyundai-kona-vs-kia-niro/</loc></url>
@@ -11529,7 +11393,6 @@
   <url><loc>https://carspitch.app/es/comparar/bmw-x1-vs-mercedes-glb/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/bmw-x1-vs-volvo-xc40/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/byd-atto-3-vs-kia-niro/</loc></url>
-  <url><loc>https://carspitch.app/es/comparar/byd-atto-3-vs-smart-3/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/byd-seal-vs-tesla-model-y/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/chevrolet-blazer-vs-nissan-murano/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/chevrolet-colorado-vs-mitsubishi-triton/</loc></url>
@@ -11614,7 +11477,6 @@
   <url><loc>https://carspitch.app/es/comparar/ford-s-max-vs-peugeot-5008/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/honda-accord-vs-mazda-mazda6/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/honda-civic-vs-kia-rio/</loc></url>
-  <url><loc>https://carspitch.app/es/comparar/honda-civic-vs-toyota-gr-yaris/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/honda-hr-v-vs-toyota-corolla/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/honda-hr-v-vs-volkswagen-t-cross/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/honda-jazz-vs-suzuki-baleno/</loc></url>
@@ -11638,7 +11500,6 @@
   <url><loc>https://carspitch.app/es/comparar/mazda-cx-30-vs-mitsubishi-asx/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/mazda-cx-60-vs-peugeot-5008/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/mazda-mazda6-vs-renault-laguna/</loc></url>
-  <url><loc>https://carspitch.app/es/comparar/mini-countryman-vs-smart-1/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/mini-countryman-vs-volvo-xc40/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/nissan-frontier-vs-toyota-hilux/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/nissan-patrol-vs-toyota-land-cruiser-prado/</loc></url>
@@ -11663,7 +11524,6 @@
   <url><loc>https://carspitch.app/es/comparar/bmw-x3-vs-lexus-nx/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/byd-atto-3-vs-jeep-avenger/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/byd-atto-3-vs-mazda-mx-30/</loc></url>
-  <url><loc>https://carspitch.app/es/comparar/byd-atto-3-vs-smart-1/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/chevrolet-equinox-vs-kia-carens/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/chevrolet-equinox-vs-mitsubishi-outlander/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/chevrolet-equinox-vs-volvo-ex30/</loc></url>
@@ -11717,6 +11577,14 @@
   <url><loc>https://carspitch.app/es/comparar/mercedes-classe-g-vs-nissan-patrol/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/mg-marvel-r-vs-mg-zs-ev/</loc></url>
   <url><loc>https://carspitch.app/es/comparar/mg-marvel-r-vs-volkswagen-id-4/</loc></url>
+  <url><loc>https://carspitch.app/es/comparar/mg-zs-ev-vs-volvo-ex30/</loc></url>
+  <url><loc>https://carspitch.app/es/comparar/mg-zs-vs-seat-arona/</loc></url>
+  <url><loc>https://carspitch.app/es/comparar/mitsubishi-outlander-vs-toyota-rav4/</loc></url>
+  <url><loc>https://carspitch.app/es/comparar/nissan-patrol-vs-toyota-highlander/</loc></url>
+  <url><loc>https://carspitch.app/es/comparar/nissan-patrol-vs-toyota-land-cruiser/</loc></url>
+  <url><loc>https://carspitch.app/es/comparar/nissan-x-trail-vs-renault-espace/</loc></url>
+  <url><loc>https://carspitch.app/es/comparar/peugeot-108-vs-skoda-citigo/</loc></url>
+  <url><loc>https://carspitch.app/es/comparar/peugeot-108-vs-volkswagen-up/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/audi-a8-vs-bmw-serie-7/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/audi-q3-vs-cupra-terramar/</loc></url>
@@ -11750,7 +11618,6 @@
   <url><loc>https://carspitch.app/it/confronto/ford-mondeo-vs-nissan-altima/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/ford-s-max-vs-volkswagen-sharan/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/genesis-g70-vs-volvo-s60/</loc></url>
-  <url><loc>https://carspitch.app/it/confronto/genesis-gv60-vs-polestar-polestar-4/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/honda-cr-v-vs-toyota-rav4/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/honda-pilot-vs-hyundai-palisade/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/hyundai-i10-vs-peugeot-107/</loc></url>
@@ -11769,17 +11636,14 @@
   <url><loc>https://carspitch.app/it/confronto/mazda-cx-5-vs-subaru-forester/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/mazda-mx-30-vs-mg-zs-ev/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/mg-mg5-vs-nissan-leaf/</loc></url>
-  <url><loc>https://carspitch.app/it/confronto/mg-zs-ev-vs-smart-1/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/nissan-kicks-vs-subaru-crosstrek/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/porsche-macan-vs-tesla-model-y/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/seat-alhambra-vs-volkswagen-sharan/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/skoda-citigo-vs-volkswagen-up/</loc></url>
-  <url><loc>https://carspitch.app/it/confronto/tesla-model-y-vs-volvo-xc40/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/toyota-c-hr-vs-toyota-yaris-cross/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/toyota-corolla-vs-toyota-prius/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/volkswagen-id-5-vs-volvo-c40-recharge/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/alfa-romeo-stelvio-vs-porsche-macan/</loc></url>
-  <url><loc>https://carspitch.app/it/confronto/alpine-a110-vs-porsche-718-cayman/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/audi-e-tron-vs-tesla-model-x/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/audi-q7-vs-mercedes-gle/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/audi-tt-vs-volkswagen-scirocco/</loc></url>
@@ -11797,7 +11661,7 @@
   <url><loc>https://carspitch.app/it/confronto/ford-mustang-vs-polestar-polestar-4/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/ford-mustang-vs-skoda-enyaq/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/ford-puma-vs-kia-stonic/</loc></url>
-  <url><loc>https://carspitch.app/it/confronto/genesis-gv60-vs-mercedes-eqa/</loc></url>
+  <url><loc>https://carspitch.app/it/confronto/honda-civic-vs-toyota-gr-yaris/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/honda-prelude-vs-toyota-celica/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/hyundai-ioniq-5-vs-skoda-enyaq/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/hyundai-kona-vs-kia-niro/</loc></url>
@@ -11830,7 +11694,6 @@
   <url><loc>https://carspitch.app/it/confronto/bmw-x1-vs-mercedes-glb/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/bmw-x1-vs-volvo-xc40/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/byd-atto-3-vs-kia-niro/</loc></url>
-  <url><loc>https://carspitch.app/it/confronto/byd-atto-3-vs-smart-3/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/byd-seal-vs-tesla-model-y/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/chevrolet-blazer-vs-nissan-murano/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/chevrolet-colorado-vs-mitsubishi-triton/</loc></url>
@@ -11915,7 +11778,6 @@
   <url><loc>https://carspitch.app/it/confronto/ford-s-max-vs-peugeot-5008/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/honda-accord-vs-mazda-mazda6/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/honda-civic-vs-kia-rio/</loc></url>
-  <url><loc>https://carspitch.app/it/confronto/honda-civic-vs-toyota-gr-yaris/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/honda-hr-v-vs-toyota-corolla/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/honda-hr-v-vs-volkswagen-t-cross/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/honda-jazz-vs-suzuki-baleno/</loc></url>
@@ -11939,7 +11801,6 @@
   <url><loc>https://carspitch.app/it/confronto/mazda-cx-30-vs-mitsubishi-asx/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/mazda-cx-60-vs-peugeot-5008/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/mazda-mazda6-vs-renault-laguna/</loc></url>
-  <url><loc>https://carspitch.app/it/confronto/mini-countryman-vs-smart-1/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/mini-countryman-vs-volvo-xc40/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/nissan-frontier-vs-toyota-hilux/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/nissan-patrol-vs-toyota-land-cruiser-prado/</loc></url>
@@ -11964,7 +11825,6 @@
   <url><loc>https://carspitch.app/it/confronto/bmw-x3-vs-lexus-nx/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/byd-atto-3-vs-jeep-avenger/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/byd-atto-3-vs-mazda-mx-30/</loc></url>
-  <url><loc>https://carspitch.app/it/confronto/byd-atto-3-vs-smart-1/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/chevrolet-equinox-vs-kia-carens/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/chevrolet-equinox-vs-mitsubishi-outlander/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/chevrolet-equinox-vs-volvo-ex30/</loc></url>
@@ -12018,4 +11878,12 @@
   <url><loc>https://carspitch.app/it/confronto/mercedes-classe-g-vs-nissan-patrol/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/mg-marvel-r-vs-mg-zs-ev/</loc></url>
   <url><loc>https://carspitch.app/it/confronto/mg-marvel-r-vs-volkswagen-id-4/</loc></url>
+  <url><loc>https://carspitch.app/it/confronto/mg-zs-ev-vs-volvo-ex30/</loc></url>
+  <url><loc>https://carspitch.app/it/confronto/mg-zs-vs-seat-arona/</loc></url>
+  <url><loc>https://carspitch.app/it/confronto/mitsubishi-outlander-vs-toyota-rav4/</loc></url>
+  <url><loc>https://carspitch.app/it/confronto/nissan-patrol-vs-toyota-highlander/</loc></url>
+  <url><loc>https://carspitch.app/it/confronto/nissan-patrol-vs-toyota-land-cruiser/</loc></url>
+  <url><loc>https://carspitch.app/it/confronto/nissan-x-trail-vs-renault-espace/</loc></url>
+  <url><loc>https://carspitch.app/it/confronto/peugeot-108-vs-skoda-citigo/</loc></url>
+  <url><loc>https://carspitch.app/it/confronto/peugeot-108-vs-volkswagen-up/</loc></url>
 </urlset>
