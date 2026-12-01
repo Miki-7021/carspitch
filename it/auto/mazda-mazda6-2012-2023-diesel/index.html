@@ -157,5 +157,26 @@ form button.sent:disabled { opacity:1; cursor:default; }
 
 <footer>Schede elaborate da fonti pubbliche (ADAC, TÜV/DEKRA, What Car?, L’Argus, Auto Plus, richiami ufficiali). I prezzi sono indicativi.</footer>
 </main>
+<script>
+// Mesure de fréquentation anonyme : pas de cookie, pas d'identifiant, pas
+// d'adresse IP. On n'envoie que le chemin, la langue, l'hôte du référent et
+// le type d'appareil. Échec silencieux : jamais bloquant pour la page.
+(() => {
+  try {
+    const endpoint = 'https://ncyojcdsgxkocxdmyhdl.supabase.co/functions/v1/analytics';
+    const body = JSON.stringify({
+      path: window.location.pathname,
+      lang: document.documentElement.lang || '',
+      ref: document.referrer || '',
+      device: window.matchMedia && window.matchMedia('(max-width: 700px)').matches ? 'mobile' : 'desktop',
+    });
+    if (navigator.sendBeacon) {
+      // Chaîne simple plutôt qu'un Blob : son type text/plain est autorisé
+      // en requête cross-origin, là où application/json peut être retiré.
+      navigator.sendBeacon(endpoint, body);
+    }
+  } catch (error) { /* jamais bloquant */ }
+})();
+</script>
 </body>
 </html>
