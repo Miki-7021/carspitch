@@ -593,11 +593,6 @@
       "to": 2019
     },
     {
-      "slug": "bmw-serie-1-2019-2024",
-      "from": 2019,
-      "to": 2024
-    },
-    {
       "slug": "bmw-serie-1-2019-2024-diesel",
       "from": 2019,
       "to": 2024
@@ -3416,11 +3411,6 @@
   ],
   "jeep|grand cherokee": [
     {
-      "slug": "jeep-grand-cherokee-2005-2010",
-      "from": 2005,
-      "to": 2010
-    },
-    {
       "slug": "jeep-grand-cherokee-2005-2010-diesel",
       "from": 2005,
       "to": 2010
@@ -5952,11 +5942,6 @@
   ],
   "peugeot|207": [
     {
-      "slug": "peugeot-207-2006-2009",
-      "from": 2006,
-      "to": 2009
-    },
-    {
       "slug": "peugeot-207-2006-2009-diesel",
       "from": 2006,
       "to": 2009
@@ -6041,11 +6026,6 @@
       "slug": "peugeot-307-2001-2005-essence",
       "from": 2001,
       "to": 2005
-    },
-    {
-      "slug": "peugeot-307-2005-2008",
-      "from": 2005,
-      "to": 2008
     },
     {
       "slug": "peugeot-307-2005-2008-diesel",
@@ -6405,11 +6385,6 @@
   ],
   "renault|alaskan": [
     {
-      "slug": "renault-alaskan-2016-2021",
-      "from": 2016,
-      "to": 2021
-    },
-    {
       "slug": "renault-alaskan-2016-2021-diesel",
       "from": 2016,
       "to": 2021
@@ -6548,11 +6523,6 @@
       "slug": "renault-espace-2023-2025-essence",
       "from": 2023,
       "to": 2025
-    },
-    {
-      "slug": "renault-espace-2023-present",
-      "from": 2023,
-      "to": 2023
     },
     {
       "slug": "renault-espace-2023-present-hybride",
@@ -6857,11 +6827,6 @@
     }
   ],
   "renault|twingo": [
-    {
-      "slug": "renault-twingo-1992-2007",
-      "from": 1992,
-      "to": 2007
-    },
     {
       "slug": "renault-twingo-1992-2007-essence",
       "from": 1992,
@@ -7985,11 +7950,6 @@
   ],
   "toyota|gr86": [
     {
-      "slug": "toyota-gr86-2021-2025",
-      "from": 2021,
-      "to": 2025
-    },
-    {
       "slug": "toyota-gr86-2021-2025-essence",
       "from": 2021,
       "to": 2025
@@ -8157,11 +8117,6 @@
       "slug": "toyota-prius-2015-2022-hybride",
       "from": 2015,
       "to": 2022
-    },
-    {
-      "slug": "toyota-prius-2022-2025",
-      "from": 2022,
-      "to": 2025
     },
     {
       "slug": "toyota-prius-2022-2025-hybride",
@@ -8583,11 +8538,6 @@
     }
   ],
   "volkswagen|golf": [
-    {
-      "slug": "volkswagen-golf-1997-2003",
-      "from": 1997,
-      "to": 2003
-    },
     {
       "slug": "volkswagen-golf-1997-2003-diesel",
       "from": 1997,
