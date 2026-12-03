@@ -117,7 +117,7 @@ form button.sent:disabled { opacity:1; cursor:default; }
 <script>
 const ENDPOINT = "https://ncyojcdsgxkocxdmyhdl.supabase.co/functions/v1/alert-confirm-email";
 const ACTION = "confirm";
-const MESSAGES = {"confirmOk":"✅ Alarm aktiviert. Sie erhalten eine E-Mail, wenn ein Angebot passt.","confirmAlready":"Dieser Alarm ist bereits aktiv.","invalid":"Dieser Link ist nicht mehr gültig. Bitte stellen Sie eine neue Anfrage.","stopOk":"✅ Sie erhalten keine Alarme mehr für diese Suche."};
+const MESSAGES = {"confirmOk":"✅ Alarm aktiviert. Sie erhalten eine E-Mail, wenn ein Angebot passt.","confirmAlready":"Dieser Alarm ist bereits aktiv.","invalid":"Dieser Link ist nicht mehr gültig. Bitte stellen Sie eine neue Anfrage. Wenn Sie bereits bestätigt haben, ist Ihr Alarm aktiv.","stopOk":"✅ Sie erhalten keine Alarme mehr für diese Suche."};
 const statusEl = document.getElementById('status');
 const token = new URLSearchParams(window.location.search).get('token') || '';
 
