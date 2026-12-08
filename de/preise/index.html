@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gebrauchtwagenpreise — nach Modell</title>
+<meta name="description" content="Preisspannen aus öffentlichen Inseraten, Markt für Markt und Generation für Generation. Je Modell: Median, Spanne und Anzahl der ausgewerteten Angebote.">
+<link rel="canonical" href="https://carspitch.app/de/preise/">
+<link rel="alternate" hreflang="fr" href="https://carspitch.app/fr/prix/">
+<link rel="alternate" hreflang="de" href="https://carspitch.app/de/preise/">
+<link rel="alternate" hreflang="nl" href="https://carspitch.app/nl/prijs/">
+<link rel="alternate" hreflang="x-default" href="https://carspitch.app/fr/prix/">
+<meta property="og:title" content="Gebrauchtwagenpreise — nach Modell">
+<meta property="og:description" content="Preisspannen aus öffentlichen Inseraten, Markt für Markt und Generation für Generation. Je Modell: Median, Spanne und Anzahl der ausgewerteten Angebote.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://carspitch.app/de/preise/">
+<meta property="og:site_name" content="Carspitch">
+<meta property="og:image" content="https://carspitch.app/og/classement.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="de">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Gebrauchtwagenpreise — nach Modell">
+<meta name="twitter:description" content="Preisspannen aus öffentlichen Inseraten, Markt für Markt und Generation für Generation. Je Modell: Median, Spanne und Anzahl der ausgewerteten Angebote.">
+<meta name="twitter:image" content="https://carspitch.app/og/classement.png">
+<style>
+:root { --ink:#0f172a; --muted:#64748b; --line:#e2e8f0; --bg:#f8fafc; --accent:#0ea5e9; }
+* { box-sizing: border-box; }
+body { margin:0; font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--ink); background:var(--bg); }
+a { color:var(--accent); }
+.wrap { max-width: 860px; margin: 0 auto; padding: 24px 18px 64px; }
+header.site { border-bottom:1px solid var(--line); background:#fff; }
+header.site .wrap { display:flex; justify-content:space-between; align-items:center; gap:14px; padding:14px 18px; flex-wrap:wrap; }
+header.site strong { font-size:18px; letter-spacing:-.01em; }
+header.site nav a { color:var(--muted); text-decoration:none; font-size:14px; }
+header.site nav.pages { display:flex; gap:14px; flex-wrap:wrap; }
+header.site nav.pages a:hover { color:var(--accent); }
+.langs { display:flex; gap:6px; flex-wrap:wrap; }
+.langs a { font-size:12px; font-weight:700; letter-spacing:.04em; text-decoration:none; color:var(--muted);
+           border:1px solid var(--line); border-radius:8px; padding:4px 8px; background:#fff; }
+.langs a[aria-current="true"] { color:#fff; background:var(--ink); border-color:var(--ink); }
+.langs a:hover { border-color:var(--accent); color:var(--accent); }
+h1 { font-size: 30px; line-height:1.25; margin: 28px 0 6px; letter-spacing:-.02em; }
+.sub { color: var(--muted); margin: 0 0 22px; }
+.badges { display:flex; flex-wrap:wrap; gap:8px; margin: 0 0 24px; }
+.badge { display:inline-flex; align-items:center; gap:6px; padding:6px 12px; border-radius:999px;
+         font-size:13px; font-weight:600; background:#fff; border:1px solid var(--line); }
+.badge.buy { color:#047857; border-color:#a7f3d0; background:#ecfdf5; }
+.badge.avoid { color:#b91c1c; border-color:#fecaca; background:#fef2f2; }
+.badge.negociate { color:#b45309; border-color:#fde68a; background:#fffbeb; }
+section { background:#fff; border:1px solid var(--line); border-radius:14px; padding: 20px 22px; margin: 0 0 18px; }
+section h2 { margin: 0 0 12px; font-size: 19px; letter-spacing:-.01em; }
+section h2 .count { color:var(--muted); font-weight:600; font-size:14px; }
+h3.cat { margin:16px 0 6px; font-size:14px; color:var(--muted); text-transform:uppercase; letter-spacing:.05em; }
+ul { margin: 0; padding-left: 20px; } li { margin: 4px 0; }
+p { margin: 0 0 12px; } p:last-child { margin-bottom: 0; }
+.muted { color: var(--muted); }
+table { width:100%; border-collapse: collapse; margin: 10px 0; font-size:14px; }
+th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align: top; }
+th { color: var(--muted); font-weight:600; font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+footer { color: var(--muted); font-size:13px; border-top:1px solid var(--line); margin-top:32px; padding-top:16px; }
+.filters { display:flex; gap:10px; flex-wrap:wrap; }
+.filters input, .filters select { padding:9px 11px; border:1px solid var(--line); border-radius:10px; font:inherit; background:#fff; }
+form .field { margin: 0 0 16px; display:flex; flex-direction:column; gap:6px; }
+form label { font-size:14px; font-weight:600; }
+form .optional { font-weight:400; color:var(--muted); }
+form input[type="text"], form input[type="email"], form select {
+  padding:11px 13px; border:1px solid var(--line); border-radius:10px; font:inherit; background:#fff; width:100%;
+}
+form .row { display:grid; gap:16px; grid-template-columns:1fr 1fr; }
+@media (max-width:560px) { form .row { grid-template-columns:1fr; } }
+form .hp { position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
+form .consent { display:flex; gap:10px; align-items:flex-start; font-weight:400; font-size:14px; color:var(--muted); margin: 4px 0 14px; }
+form .consent input { margin-top:3px; }
+form .note { font-size:13px; color:var(--muted); margin: 0 0 16px; }
+form button { padding:12px 22px; border:0; border-radius:10px; background:var(--ink); color:#fff; font:inherit; font-weight:700; cursor:pointer; }
+form button:disabled { opacity:.6; cursor:progress; }
+form button.sent { background:#047857; }
+form button.sent:disabled { opacity:1; cursor:default; }
+.feedback { min-height:22px; font-size:14px; margin: 12px 0 0; }
+.feedback.ok { color:#047857; } .feedback.err { color:#b91c1c; }
+.feedback .confirm { display:inline-block; margin:10px 0 6px; padding:12px 22px; border-radius:10px;
+  background:#229ed9; color:#fff; font-weight:700; text-decoration:none; }
+.feedback .confirm:hover { background:#1b87ba; }
+.feedback .confirm.waiting { background:#94a3b8; pointer-events:none; }
+.cta-alert { display:inline-block; margin: 4px 0 22px; padding: 12px 22px; border-radius: 10px;
+  background:#0f172a; color:#fff; font-weight:700; text-decoration:none; font-size:15px; }
+.cta-alert:hover { background:#1e293b; }
+</style>
+
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <strong>Carspitch</strong>
+    <nav class="langs" aria-label="Sprache"><a href="/fr/prix/" hreflang="fr" lang="fr">FR</a><a href="/de/preise/" hreflang="de" lang="de" aria-current="true">DE</a><a href="/nl/prijs/" hreflang="nl" lang="nl">NL</a></nav>
+    <nav class="pages">
+      <a href="/de/">Alle Berichte</a>
+      <a href="/de/marken/">Marken</a>
+      <a href="/de/vergleich/">Vergleiche</a>
+      <a href="/de/rangliste/">Rangliste</a>
+      <a href="/de/methode/">Methode</a>
+      <a href="/de/ueber-uns/">Über uns</a>
+      <a href="/de/alarm/" class="cta">Alarm</a>
+      <a href="/de/kontakt/">Kontakt</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+<h1>Gebrauchtwagenpreise — nach Modell</h1>
+<p class="sub">Preisspannen aus öffentlichen Inseraten, Markt für Markt und Generation für Generation. Je Modell: Median, Spanne und Anzahl der ausgewerteten Angebote.</p>
+<section><ul><li><a href="/de/preise/volkswagen-golf/">Volkswagen Golf</a> — 2.000 € – 27.620 € · 319 angebote</li><li><a href="/de/preise/volkswagen-polo/">Volkswagen Polo</a> — 1.950 € – 15.990 € · 287 angebote</li><li><a href="/de/preise/volkswagen-passat/">Volkswagen Passat</a> — 1.999 € – 24.970 € · 507 angebote</li><li><a href="/de/preise/volkswagen-tiguan/">Volkswagen Tiguan</a> — 9.990 € – 34.950 € · 189 angebote</li><li><a href="/de/preise/volkswagen-t-roc/">Volkswagen T-Roc</a> — 18.950 € – 23.990 € · 122 angebote</li><li><a href="/de/preise/volkswagen-caddy/">Volkswagen Caddy</a> — 7.950 € – 20.837 € · 174 angebote</li><li><a href="/de/preise/audi-a4/">Audi A4</a> — 2.900 € – 21.900 € · 275 angebote</li><li><a href="/de/preise/audi-a3/">Audi A3</a> — 4.300 € – 23.945 € · 170 angebote</li><li><a href="/de/preise/audi-a6/">Audi A6</a> — 2.500 € – 29.800 € · 286 angebote</li><li><a href="/de/preise/bmw-serie-3/">BMW Série 3</a> — 4.880 € – 23.888 € · 230 angebote</li><li><a href="/de/preise/bmw-serie-5/">BMW Série 5</a> — 7.990 € – 35.499 € · 327 angebote</li><li><a href="/de/preise/bmw-x1/">BMW X1</a> — 9.500 € – 34.444 € · 237 angebote</li><li><a href="/de/preise/bmw-x3/">BMW X3</a> — 5.900 € – 31.690 € · 203 angebote</li><li><a href="/de/preise/mercedes-classe-c/">Mercedes Classe C</a> — 9.490 € – 23.750 € · 129 angebote</li><li><a href="/de/preise/mercedes-classe-a/">Mercedes Classe A</a> — 4.750 € – 20.900 € · 171 angebote</li><li><a href="/de/preise/mercedes-glc/">Mercedes GLC</a> — 32.000 € – 37.710 € · 136 angebote</li><li><a href="/de/preise/opel-corsa/">Opel Corsa</a> — 1.990 € – 15.445 € · 218 angebote</li><li><a href="/de/preise/opel-astra/">Opel Astra</a> — 2.499 € – 17.990 € · 267 angebote</li><li><a href="/de/preise/ford-focus/">Ford Focus</a> — 1.350 € – 18.890 € · 241 angebote</li><li><a href="/de/preise/ford-fiesta/">Ford Fiesta</a> — 1.990 € – 10.990 € · 174 angebote</li><li><a href="/de/preise/ford-kuga/">Ford Kuga</a> — 5.800 € – 22.445 € · 203 angebote</li><li><a href="/de/preise/skoda-octavia/">Skoda Octavia</a> — 4.990 € – 21.990 € · 183 angebote</li><li><a href="/de/preise/skoda-fabia/">Skoda Fabia</a> — 3.990 € – 15.900 € · 253 angebote</li><li><a href="/de/preise/skoda-kodiaq/">Skoda Kodiaq</a> — 23.900 € – 39.488 € · 193 angebote</li><li><a href="/de/preise/seat-ibiza/">Seat Ibiza</a> — 1.750 € – 17.450 € · 197 angebote</li><li><a href="/de/preise/seat-leon/">Seat Leon</a> — 3.950 € – 17.980 € · 189 angebote</li><li><a href="/de/preise/toyota-yaris/">Toyota Yaris</a> — 2.899 € – 19.450 € · 224 angebote</li><li><a href="/de/preise/toyota-corolla/">Toyota Corolla</a> — 2.950 € – 24.490 € · 270 angebote</li><li><a href="/de/preise/toyota-rav4/">Toyota RAV4</a> — 4.249 € – 35.490 € · 220 angebote</li><li><a href="/de/preise/hyundai-tucson/">Hyundai Tucson</a> — 8.900 € – 26.900 € · 173 angebote</li><li><a href="/de/preise/kia-sportage/">Kia Sportage</a> — 4.800 € – 25.500 € · 295 angebote</li><li><a href="/de/preise/renault-clio/">Renault Clio</a> — 3.200 € – 13.990 € · 154 angebote</li><li><a href="/de/preise/renault-captur/">Renault Captur</a> — 9.990 € – 14.990 € · 93 angebote</li><li><a href="/de/preise/peugeot-208/">Peugeot 208</a> — 5.190 € – 14.950 € · 94 angebote</li><li><a href="/de/preise/peugeot-308/">Peugeot 308</a> — 3.700 € – 19.450 € · 191 angebote</li><li><a href="/de/preise/citroen-c3/">Citroën C3</a> — 2.090 € – 13.440 € · 210 angebote</li><li><a href="/de/preise/nissan-qashqai/">Nissan Qashqai</a> — 5.999 € – 23.490 € · 211 angebote</li><li><a href="/de/preise/fiat-500/">Fiat 500</a> — 9.950 € – 10.880 € · 49 angebote</li><li><a href="/de/preise/dacia-duster/">Dacia Duster</a> — 5.999 € – 19.940 € · 245 angebote</li><li><a href="/de/preise/dacia-sandero/">Dacia Sandero</a> — 2.999 € – 14.450 € · 176 angebote</li></ul></section>
+<footer>Berichte aus öffentlichen Quellen (ADAC, TÜV/DEKRA, What Car?, L’Argus, Auto Plus, offizielle Rückrufe). Preise sind Richtwerte.</footer>
+</main>
+<script>
+// Mesure de fréquentation anonyme : pas de cookie, pas d'identifiant, pas
+// d'adresse IP. On n'envoie que le chemin, la langue, l'hôte du référent et
+// le type d'appareil. Échec silencieux : jamais bloquant pour la page.
+(() => {
+  try {
+    const endpoint = 'https://ncyojcdsgxkocxdmyhdl.supabase.co/functions/v1/analytics';
+    const body = JSON.stringify({
+      path: window.location.pathname,
+      lang: document.documentElement.lang || '',
+      ref: document.referrer || '',
+      device: window.matchMedia && window.matchMedia('(max-width: 700px)').matches ? 'mobile' : 'desktop',
+    });
+    if (navigator.sendBeacon) {
+      // Chaîne simple plutôt qu'un Blob : son type text/plain est autorisé
+      // en requête cross-origin, là où application/json peut être retiré.
+      navigator.sendBeacon(endpoint, body);
+    }
+  } catch (error) { /* jamais bloquant */ }
+})();
+</script>
+</body>
+</html>
