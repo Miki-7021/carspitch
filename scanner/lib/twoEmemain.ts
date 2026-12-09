@@ -123,6 +123,16 @@ export interface TwoEmemainParseContext {
  * sans prix (`priceType` autre que FIXED/ NEGOTIABLE sans montant) sont
  * écartées : on ne peut pas comparer ce qui n'a pas de prix.
  */
+/** Déduit la motorisation d'un texte libre (titre + description). */
+function detectFuel(text: string): string | null {
+  const value = String(text ?? '').toLowerCase();
+  if (/hybride|hybrid|phev/.test(value)) return 'Hybride';
+  if (/diesel|gasoil|gazole|\bcdi\b|\btdi\b|\bhdi\b|\bdci\b/.test(value)) return 'Diesel';
+  if (/électrique|electrique|elektrisch/.test(value)) return 'Électrique';
+  if (/essence|benzine|petrol|gasoline/.test(value)) return 'Essence';
+  return null;
+}
+
 export function mapTwoEmemainListing(
   raw: unknown,
   context: TwoEmemainParseContext = {},
@@ -158,7 +168,9 @@ export function mapTwoEmemainListing(
   const year = Number(attributes.get('constructionYear') ?? '') || null;
   const mileage = Number((attributes.get('mileage') ?? '').replace(/[^\d]/g, '')) || null;
   const description = readString(listing, 'description') ?? '';
-  const fuel = attributes.get('fuel') ?? null;
+  // Certaines annonces n'exposent pas la motorisation : on la déduit du
+  // texte, sinon la fiche liée peut viser le mauvais carburant.
+  const fuel = attributes.get('fuel') ?? detectFuel(`${title} ${description}`);
 
   const seller = asRecord(listing['sellerInformation']);
   const sellerName = readString(seller, 'sellerName');

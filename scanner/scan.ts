@@ -33,6 +33,8 @@ const MATCH_SECRET = process.env['MATCH_SECRET'] ?? '';
 
 const SITE = 'https://carspitch.app';
 const MIN_DISCOUNT = 0.18;      // 18 % sous la cote
+// Plafond de sécurité : nombre d'annonces envoyées au matcher par passage.
+const MAX_NOTIFY = 40;
 const MAX_ALERTS = 2;           // par passage, tous modèles confondus
 const MAX_PER_MODEL = 1;        // pour qu'un modèle ne prenne pas toute la place
 const MIN_SAMPLES = 6;          // annonces nécessaires pour une cote
@@ -429,6 +431,7 @@ async function main(): Promise<void> {
   const startedAt = new Date();
   let alerts = 0;
   let scanned = 0;
+  let notified = 0;
 
   for (const target of targets) {
     // On continue à collecter même quand le plafond d'envoi est atteint :
@@ -466,7 +469,15 @@ async function main(): Promise<void> {
       // un véhicule accidenté ou une erreur de saisie : on ne l'annonce pas.
       if (discount < MIN_DISCOUNT || discount > 0.55) continue;
 
-      // Plafond d'envoi : au-delà, on continue de comparer mais on n'envoie plus.
+      // Les alertes personnelles ne dépendent pas du plafond du canal public :
+      // le matcher reçoit chaque pépite, même quand Telegram est déjà saturé.
+      // Sans cela, les demandes arrivées en fin de liste ne recevaient jamais rien.
+      if (notified < MAX_NOTIFY) {
+        notified += 1;
+        await notifyMatcher(ad, target);
+      }
+
+      // Plafond d'envoi du canal public.
       if (alerts >= MAX_ALERTS || found >= MAX_PER_MODEL) continue;
 
       seen[`${ad.platform}:${ad.externalId}`] = startedAt.toISOString();
@@ -477,7 +488,6 @@ async function main(): Promise<void> {
       if (sent) {
         alerts += 1;
         found += 1;
-        await notifyMatcher(ad, target);
         await new Promise((resolve) => setTimeout(resolve, 1200));
       }
     }
