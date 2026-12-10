@@ -287,7 +287,12 @@ async function sendTelegram(text: string): Promise<boolean> {
   }
 }
 
-async function notifyMatcher(ad: RawAd, target: Target): Promise<void> {
+async function notifyMatcher(
+  ad: RawAd,
+  target: Target,
+  reference: { expected: number; samples: number },
+  discount: number,
+): Promise<void> {
   if (DRY_RUN || !ALERT_MATCH_URL) return;
   try {
     const matchResponse = await fetch(ALERT_MATCH_URL, {
@@ -309,6 +314,10 @@ async function notifyMatcher(ad: RawAd, target: Target): Promise<void> {
         external_id: ad.externalId,
         // Fiche de fiabilité correspondante, pour le lien dans l'alerte.
         slug: slugFor(target.brand, target.model, ad.year, ad.fuel),
+        // Cote et décote : l'email peut expliquer pourquoi il est envoyé.
+        expected: reference ? Math.round(reference.expected) : null,
+        discount: reference && Number.isFinite(discount) ? Number(discount.toFixed(3)) : null,
+        samples: reference ? reference.samples : null,
       }),
     });
 
@@ -474,7 +483,7 @@ async function main(): Promise<void> {
       // Sans cela, les demandes arrivées en fin de liste ne recevaient jamais rien.
       if (notified < MAX_NOTIFY) {
         notified += 1;
-        await notifyMatcher(ad, target);
+        await notifyMatcher(ad, target, reference, discount);
       }
 
       // Plafond d'envoi du canal public.
