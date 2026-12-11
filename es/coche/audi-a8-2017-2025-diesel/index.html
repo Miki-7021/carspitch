@@ -70,6 +70,20 @@ th { color: var(--muted); font-weight:600; font-size:13px; text-transform:upperc
 footer { color: var(--muted); font-size:13px; border-top:1px solid var(--line); margin-top:32px; padding-top:16px; }
 .filters { display:flex; gap:10px; flex-wrap:wrap; }
 .filters input, .filters select { padding:9px 11px; border:1px solid var(--line); border-radius:10px; font:inherit; background:#fff; }
+.filters .suggest { position:relative; flex:1 1 220px; }
+.filters .suggest input { width:100%; }
+.suggest-list { position:absolute; left:0; right:0; top:calc(100% + 4px); background:#fff;
+  border:1px solid var(--line); border-radius:10px; box-shadow:0 8px 20px rgba(15,23,42,.08);
+  max-height:280px; overflow:auto; z-index:20; display:none; }
+.suggest-list.open { display:block; }
+.suggest-list button { display:block; width:100%; text-align:left; padding:9px 12px; border:0;
+  background:none; font:inherit; color:var(--ink); cursor:pointer; }
+.suggest-list button:hover, .suggest-list button[aria-selected="true"] { background:#f1f5f9; }
+.chips { display:flex; flex-wrap:wrap; gap:8px; list-style:none; padding:0; margin:0; }
+.chips a { display:inline-block; padding:7px 12px; border:1px solid var(--line);
+  border-radius:999px; text-decoration:none; }
+#more { margin:14px 0 0; padding:10px 18px; border:1px solid var(--line);
+  border-radius:10px; background:#fff; font:inherit; cursor:pointer; }
 form .field { margin: 0 0 16px; display:flex; flex-direction:column; gap:6px; }
 form label { font-size:14px; font-weight:600; }
 form .optional { font-weight:400; color:var(--muted); }
@@ -191,6 +205,7 @@ form button.sent:disabled { opacity:1; cursor:default; }
 <footer>Fichas elaboradas a partir de fuentes públicas (ADAC, TÜV/DEKRA, What Car?, L’Argus, Auto Plus, llamadas oficiales). Los precios son indicativos.</footer>
 </main>
 <script>
+
 // Mesure de fréquentation anonyme : pas de cookie, pas d'identifiant, pas
 // d'adresse IP. On n'envoie que le chemin, la langue, l'hôte du référent et
 // le type d'appareil. Échec silencieux : jamais bloquant pour la page.
@@ -210,6 +225,7 @@ form button.sent:disabled { opacity:1; cursor:default; }
     }
   } catch (error) { /* jamais bloquant */ }
 })();
+
 </script>
 </body>
 </html>
