@@ -116,12 +116,39 @@ async function throttle(minIntervalMs: number): Promise<void> {
  * récentes d'abord ») : c'est elle qui permet de s'arrêter dès qu'une page ne
  * contient plus que des annonces déjà vues.
  */
+/**
+ * Certaines marques n'ont pas le même slug chez AutoScout24 que dans notre
+ * catalogue : Mercedes-Benz, DS Automobiles, et Vauxhall qui est vendu sous
+ * le nom Opel en Europe continentale. Sans ces alias, la recherche renvoie
+ * 404 et le modèle reste sans prix.
+ */
+const BRAND_ALIASES: Record<string, string> = {
+  mercedes: 'mercedes-benz',
+  ds: 'ds-automobiles',
+  vauxhall: 'opel',
+};
+
+// Même problème pour certains modèles : AutoScout24 écrit les DS avec un
+// trait d'union (« ds-4 ») là où notre catalogue écrit « DS4 ».
+const MODEL_ALIASES: Record<string, string> = {
+  'ds|ds3': 'ds-3',
+  'ds|ds4': 'ds-4',
+  'ds|ds7': 'ds-7',
+  'ds|ds9': 'ds-9',
+  'ds|ds5': 'ds-5',
+  'ds|ds3 crossback': 'ds-3-crossback',
+  'ds|ds4 crossback': 'ds-4-crossback',
+  'volvo|c40 recharge': 'c40',
+  'mg|zs ev': 'zs',
+};
+
 export function buildSearchUrl(target: SearchTarget, market: MarketCountry = 'BE'): string {
   const marketplace = MARKETPLACES[market];
-  const url = new URL(
-    `/${marketplace.locale}/lst/${slugify(target.brand)}/${slugify(target.model)}`,
-    marketplace.origin,
-  );
+  const brandKey = String(target.brand).toLowerCase();
+  const modelKey = `${brandKey}|${String(target.model).toLowerCase()}`;
+  const brandSlug = slugify(BRAND_ALIASES[brandKey] ?? target.brand);
+  const modelSlug = slugify(MODEL_ALIASES[modelKey] ?? target.model);
+  const url = new URL(`/${marketplace.locale}/lst/${brandSlug}/${modelSlug}`, marketplace.origin);
 
   url.searchParams.set('atype', 'C');
   url.searchParams.set('cy', target.countries.map((country) => COUNTRY_CODES[country]).join(','));
