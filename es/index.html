@@ -119,6 +119,8 @@ form button.sent:disabled { opacity:1; cursor:default; }
 .article table { display:block; overflow-x:auto; }
 .article em { color: var(--muted); }
 @media (max-width:600px) { .article { padding: 2px 16px 16px; } .article h1 { font-size: 26px; } .article h2 { font-size: 20px; } }
+.guide-hits { background:#fff; border:1px solid var(--line); border-radius:12px; padding:12px 18px; margin: 0 0 16px; }
+.guide-hits p { margin: 0 0 6px; }
 </style>
 
 </head>
@@ -176,6 +178,7 @@ form button.sent:disabled { opacity:1; cursor:default; }
     </select>
   </div>
   <p class="muted" id="count"></p>
+  <div id="guide-hits" class="guide-hits" hidden></div>
 </section>
 
 <section>
@@ -191,6 +194,8 @@ const DATA = [{"slug":"volkswagen-caddy-2003-2015-essence","brand":"Volkswagen",
 const SEGMENT = "coche";
 const LABEL_RESULTS = "ficha(s)";
 const LABEL_MORE = "Mostrar más";
+const GUIDE_DATA = [];
+const LABEL_GUIDE = "";
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const ficheHref = (row) => '/' + "es" + '/' + SEGMENT + '/' + encodeURIComponent(row.slug) + '/';
@@ -216,7 +221,18 @@ function filtered() {
     : (b.score ?? 0) - (a.score ?? 0));
 }
 
+function renderGuideHits() {
+  const q = $('q').value.trim().toLowerCase();
+  const box = $('guide-hits');
+  if (!box) return;
+  const hits = q.length >= 2 ? GUIDE_DATA.filter((guide) => guide.keywords.includes(q)) : [];
+  box.hidden = hits.length === 0;
+  box.innerHTML = hits.length
+    ? '<p class="muted">' + esc(LABEL_GUIDE) + '</p><ul>' + hits.map((guide) => '<li><a href="' + guide.path + '"><strong>' + esc(guide.title) + '</strong></a></li>').join('') + '</ul>'
+    : '';
+}
 function renderRows() {
+  renderGuideHits();
   const list = filtered();
   const visible = list.slice(0, shown);
   $('count').textContent = list.length ? (Math.min(shown, list.length) + ' / ' + list.length + ' ' + LABEL_RESULTS) : ('0 ' + LABEL_RESULTS);

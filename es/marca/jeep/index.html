@@ -119,6 +119,8 @@ form button.sent:disabled { opacity:1; cursor:default; }
 .article table { display:block; overflow-x:auto; }
 .article em { color: var(--muted); }
 @media (max-width:600px) { .article { padding: 2px 16px 16px; } .article h1 { font-size: 26px; } .article h2 { font-size: 20px; } }
+.guide-hits { background:#fff; border:1px solid var(--line); border-radius:12px; padding:12px 18px; margin: 0 0 16px; }
+.guide-hits p { margin: 0 0 6px; }
 </style>
 
 </head>
@@ -144,6 +146,7 @@ form button.sent:disabled { opacity:1; cursor:default; }
 
 <h1>Jeep</h1>
 <p class="sub">Los 17 modelos Jeep documentados, ordenados por puntuación de fiabilidad. Cada ficha detalla los puntos fuertes, las averías conocidas y qué revisar antes de comprar.</p>
+
 <section>
   <h2>modelos <span class="count">17</span> · Puntuación media 67/100</h2>
   <table><thead><tr><th>Modelo</th><th>Combustible</th><th>Años</th><th>Veredicto</th><th>Puntuación</th></tr></thead><tbody><tr><td><a href="/es/coche/jeep-avenger-2022-2025-electrique/">Jeep Avenger</a></td><td>Eléctrico</td><td class="muted">2022 – 2025</td><td>COMPRAR</td><td><strong>82</strong></td></tr><tr><td><a href="/es/coche/jeep-avenger-2022-2025-essence/">Jeep Avenger</a></td><td>Gasolina</td><td class="muted">2022 – 2025</td><td>NEGOCIAR</td><td><strong>76</strong></td></tr><tr><td><a href="/es/coche/jeep-compass-2017-2025-diesel/">Jeep Compass</a></td><td>Diésel</td><td class="muted">2017 – 2025</td><td>NEGOCIAR</td><td><strong>72</strong></td></tr><tr><td><a href="/es/coche/jeep-wrangler-2006-2018-essence/">Jeep Wrangler</a></td><td>Gasolina</td><td class="muted">2006 – 2018</td><td>NEGOCIAR</td><td><strong>72</strong></td></tr><tr><td><a href="/es/coche/jeep-wrangler-2018-2025-essence/">Jeep Wrangler</a></td><td>Gasolina</td><td class="muted">2018 – 2025</td><td>NEGOCIAR</td><td><strong>72</strong></td></tr><tr><td><a href="/es/coche/jeep-renegade-2014-2025-essence/">Jeep Renegade</a></td><td>Gasolina</td><td class="muted">2014 – 2025</td><td>NEGOCIAR</td><td><strong>68</strong></td></tr><tr><td><a href="/es/coche/jeep-compass-2017-2025-essence/">Jeep Compass</a></td><td>Gasolina</td><td class="muted">2017 – 2025</td><td>NEGOCIAR</td><td><strong>68</strong></td></tr><tr><td><a href="/es/coche/jeep-grand-cherokee-2011-2021-essence/">Jeep Grand Cherokee</a></td><td>Gasolina</td><td class="muted">2011 – 2021</td><td>NEGOCIAR</td><td><strong>68</strong></td></tr><tr><td><a href="/es/coche/jeep-renegade-2014-2025-diesel/">Jeep Renegade</a></td><td>Diésel</td><td class="muted">2014 – 2025</td><td>NEGOCIAR</td><td><strong>68</strong></td></tr><tr><td><a href="/es/coche/jeep-wrangler-2006-2018-diesel/">Jeep Wrangler</a></td><td>Diésel</td><td class="muted">2006 – 2018</td><td></td><td><strong>68</strong></td></tr><tr><td><a href="/es/coche/jeep-wrangler-2018-2025-diesel/">Jeep Wrangler</a></td><td>Diésel</td><td class="muted">2018 – 2025</td><td>NEGOCIAR</td><td><strong>65</strong></td></tr><tr><td><a href="/es/coche/jeep-grand-cherokee-2005-2010-diesel/">Jeep Grand Cherokee</a></td><td>Diésel</td><td class="muted">2005 – 2010</td><td>NEGOCIAR</td><td><strong>65</strong></td></tr><tr><td><a href="/es/coche/jeep-grand-cherokee-2011-2021-diesel/">Jeep Grand Cherokee</a></td><td>Diésel</td><td class="muted">2011 – 2021</td><td>NEGOCIAR</td><td><strong>62</strong></td></tr><tr><td><a href="/es/coche/jeep-grand-cherokee-2005-2010-essence/">Jeep Grand Cherokee</a></td><td>Gasolina</td><td class="muted">2005 – 2010</td><td>NEGOCIAR</td><td><strong>62</strong></td></tr><tr><td><a href="/es/coche/jeep-grand-cherokee-2021-2025-hybride/">Jeep Grand Cherokee</a></td><td>Híbrido</td><td class="muted">2021 – 2025</td><td>NEGOCIAR</td><td><strong>60</strong></td></tr><tr><td><a href="/es/coche/jeep-grand-cherokee-2021-2025-essence/">Jeep Grand Cherokee</a></td><td>Gasolina</td><td class="muted">2021 – 2025</td><td>NEGOCIAR</td><td><strong>58</strong></td></tr><tr><td><a href="/es/coche/jeep-compass-2006-2016/">Jeep Compass</a></td><td></td><td class="muted">2006 – 2016</td><td>NEGOCIAR</td><td><strong>55</strong></td></tr></tbody></table>
@@ -152,8 +155,6 @@ form button.sent:disabled { opacity:1; cursor:default; }
   <h2>Comparativas</h2>
   <ul><li><a href="/es/comparar/fiat-500x-vs-jeep-renegade/">¿Fiat 500X o Jeep Renegade?</a></li><li><a href="/es/comparar/ford-bronco-vs-jeep-wrangler/">¿Ford Bronco o Jeep Wrangler?</a></li><li><a href="/es/comparar/jeep-avenger-vs-mg-zs-ev/">¿Jeep Avenger o MG ZS EV?</a></li><li><a href="/es/comparar/citroen-c5-aircross-vs-jeep-compass/">¿Citroën C5 Aircross o Jeep Compass?</a></li><li><a href="/es/comparar/jeep-grand-cherokee-vs-land-rover-defender/">¿Jeep Grand Cherokee o Land Rover Defender?</a></li><li><a href="/es/comparar/jeep-wrangler-vs-land-rover-defender/">¿Jeep Wrangler o Land Rover Defender?</a></li></ul>
   <p><a href="/es/comparar/">300 comparativas de fiabilidad</a></p>
-</section>
-
 </section>
 <p><a href="/es/marcas/">Todas las marcas</a></p>
 
