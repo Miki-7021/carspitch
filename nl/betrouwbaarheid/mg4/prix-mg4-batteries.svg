@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 600" width="760" height="600" role="img" aria-label="Gevraagde mediaanprijs — MG4 per batterij en per land" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title>Gevraagde mediaanprijs — MG4 per batterij en per land</title>
+<rect width="760" height="600" fill="#ffffff"/>
+<text x="16" y="30" font-size="18" font-weight="700" fill="#111827">Gevraagde mediaanprijs — MG4 per batterij en per land</text>
+<text x="16" y="51" font-size="12" fill="#6b7280">AutoScout24, december 2026 · medianen in € · n = aantal zoekertjes</text>
+<rect x="16" y="67" width="10" height="10" rx="2" fill="#2563eb"/>
+<text x="31" y="76.5" font-size="12" fill="#374151">Frankrijk</text>
+<rect x="110.6" y="67" width="10" height="10" rx="2" fill="#7c3aed"/>
+<text x="125.6" y="76.5" font-size="12" fill="#374151">België</text>
+<rect x="186" y="67" width="10" height="10" rx="2" fill="#0d9488"/>
+<text x="201" y="76.5" font-size="12" fill="#374151">Nederland</text>
+<rect x="280.6" y="67" width="10" height="10" rx="2" fill="#d97706"/>
+<text x="295.6" y="76.5" font-size="12" fill="#374151">Duitsland</text>
+<line x1="148" y1="108" x2="148" y2="508" stroke="#e5e7eb" stroke-width="1"/>
+<text x="148" y="524" text-anchor="middle" font-size="10.5" fill="#6b7280">0 €</text>
+<line x1="250" y1="108" x2="250" y2="508" stroke="#e5e7eb" stroke-width="1"/>
+<text x="250" y="524" text-anchor="middle" font-size="10.5" fill="#6b7280">10.000 €</text>
+<line x1="352" y1="108" x2="352" y2="508" stroke="#e5e7eb" stroke-width="1"/>
+<text x="352" y="524" text-anchor="middle" font-size="10.5" fill="#6b7280">20.000 €</text>
+<line x1="454" y1="108" x2="454" y2="508" stroke="#e5e7eb" stroke-width="1"/>
+<text x="454" y="524" text-anchor="middle" font-size="10.5" fill="#6b7280">30.000 €</text>
+<line x1="556" y1="108" x2="556" y2="508" stroke="#e5e7eb" stroke-width="1"/>
+<text x="556" y="524" text-anchor="middle" font-size="10.5" fill="#6b7280">40.000 €</text>
+<text x="14" y="146" font-size="12" font-weight="600" fill="#111827">51 kWh</text>
+<rect x="148" y="112" width="187.6" height="12" rx="2" fill="#2563eb" opacity="1"/>
+<text x="342.6" y="122" font-size="10.5" fill="#374151">18.390 € · n=13</text>
+<rect x="148" y="128" width="210.6" height="12" rx="2" fill="#7c3aed" opacity="1"/>
+<text x="365.6" y="138" font-size="10.5" fill="#374151">20.650 € · n=7</text>
+<rect x="148" y="144" width="193.7" height="12" rx="2" fill="#0d9488" opacity="1"/>
+<text x="348.7" y="154" font-size="10.5" fill="#374151">18.995 € · n=11</text>
+<rect x="148" y="160" width="189.6" height="12" rx="2" fill="#d97706" opacity="1"/>
+<text x="344.6" y="170" font-size="10.5" fill="#374151">18.590 € · n=50</text>
+<text x="14" y="228" font-size="12" font-weight="600" fill="#111827">64 kWh NMC</text>
+<rect x="148" y="194" width="224.3" height="12" rx="2" fill="#2563eb" opacity="1"/>
+<text x="379.3" y="204" font-size="10.5" fill="#374151">21.990 € · n=5</text>
+<rect x="148" y="210" width="275.0" height="12" rx="2" fill="#7c3aed" opacity="1"/>
+<text x="430.0" y="220" font-size="10.5" fill="#374151">26.960 € · n=5</text>
+<rect x="148" y="226" width="224.3" height="12" rx="2" fill="#0d9488" opacity="1"/>
+<text x="379.3" y="236" font-size="10.5" fill="#374151">21.995 € · n=53</text>
+<rect x="148" y="242" width="260.1" height="12" rx="2" fill="#d97706" opacity="1"/>
+<text x="415.1" y="252" font-size="10.5" fill="#374151">25.500 € · n=45</text>
+<text x="14" y="310" font-size="12" font-weight="600" fill="#111827">64 kWh LFP 2026</text>
+<rect x="148" y="276" width="249.9" height="12" rx="2" fill="#2563eb" opacity="0.32"/>
+<text x="404.9" y="286" font-size="10.5" fill="#6b7280">24.500 € · n=1</text>
+<rect x="148" y="292" width="354.5" height="12" rx="2" fill="#7c3aed" opacity="0.32"/>
+<text x="509.5" y="302" font-size="10.5" fill="#6b7280">34.755 € · n=2</text>
+<rect x="148" y="308" width="352.9" height="12" rx="2" fill="#0d9488" opacity="0.32"/>
+<text x="507.9" y="318" font-size="10.5" fill="#6b7280">34.600 € · n=1</text>
+<rect x="148" y="324" width="305.9" height="12" rx="2" fill="#d97706" opacity="1"/>
+<text x="460.9" y="334" font-size="10.5" fill="#374151">29.990 € · n=23</text>
+<text x="14" y="392" font-size="12" font-weight="600" fill="#111827">77 kWh</text>
+<rect x="148" y="358" width="305.9" height="12" rx="2" fill="#2563eb" opacity="0.32"/>
+<text x="460.9" y="368" font-size="10.5" fill="#6b7280">29.990 € · n=3</text>
+<rect x="148" y="374" width="335.6" height="12" rx="2" fill="#7c3aed" opacity="0.32"/>
+<text x="490.6" y="384" font-size="10.5" fill="#6b7280">32.900 € · n=4</text>
+<rect x="148" y="390" width="280.4" height="12" rx="2" fill="#0d9488" opacity="1"/>
+<text x="435.4" y="400" font-size="10.5" fill="#374151">27.495 € · n=7</text>
+<rect x="148" y="406" width="305.9" height="12" rx="2" fill="#d97706" opacity="0.32"/>
+<text x="460.9" y="416" font-size="10.5" fill="#6b7280">29.990 € · n=1</text>
+<text x="14" y="474" font-size="12" font-weight="600" fill="#111827">XPower 64 kWh</text>
+<rect x="148" y="440" width="362.0" height="12" rx="2" fill="#2563eb" opacity="0.32"/>
+<text x="517.0" y="450" font-size="10.5" fill="#6b7280">35.490 € · n=2</text>
+<rect x="148" y="456" width="295.7" height="12" rx="2" fill="#7c3aed" opacity="0.32"/>
+<text x="450.7" y="466" font-size="10.5" fill="#6b7280">28.990 € · n=3</text>
+<rect x="148" y="472" width="356.9" height="12" rx="2" fill="#0d9488" opacity="0.32"/>
+<text x="511.9" y="482" font-size="10.5" fill="#6b7280">34.995 € · n=2</text>
+<rect x="148" y="488" width="372.2" height="12" rx="2" fill="#d97706" opacity="1"/>
+<text x="527.2" y="498" font-size="10.5" fill="#374151">36.490 € · n=8</text>
+<text x="16" y="546" font-size="10.5" fill="#6b7280">Bron: AutoScout24, interne meting Carspitch van 19 december 2026 — 303 unieke zoekertjes, 246 geclassificeerd (2022-2026).</text>
+<text x="16" y="561" font-size="10.5" fill="#6b7280">Medianen van vraagprijzen. Lichte balken: minder dan 5 zoekertjes. Grafiek Carspitch.</text>
+</svg>
