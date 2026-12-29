@@ -246,6 +246,8 @@ img { max-width:100%; height:auto; }
 // Mesure de fréquentation anonyme : chemin, langue, référent, type d'appareil.
 // Pas de cookie, pas d'identifiant, pas d'adresse IP envoyée par la page.
 (() => { try {
+  // Respect des signaux d'opposition du navigateur.
+  if (navigator.doNotTrack === '1' || window.doNotTrack === '1' || navigator.globalPrivacyControl === true) return;
   const endpoint = "/api/analytics";
   const body = new Blob([JSON.stringify({
     path: window.location.pathname,

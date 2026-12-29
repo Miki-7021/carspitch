@@ -188,7 +188,12 @@ img { max-width:100%; height:auto; }
     <p class="kicker">INFORMATIONS LÉGALES</p>
     <h1 style="font-size:36px;line-height:1.15;letter-spacing:-.03em;margin:0 0 10px">Mentions légales</h1>
     <h2>Éditeur du site</h2>
-    <p>Carspitch est un site éditorial indépendant consacré à la fiabilité des voitures d’occasion et à une sélection hebdomadaire d’annonces, édité par <strong>Michel</strong> — Carspitch. Contact : <a href="mailto:contact@carspitch.app">contact@carspitch.app</a>. Responsable de la publication : Michel.</p>
+    <p>Carspitch est un site éditorial indépendant consacré à la fiabilité des voitures d’occasion et à une sélection hebdomadaire d’annonces.</p>
+    <p>Il est édité à titre personnel par <strong>Michel De Wael</strong>, personne physique.</p>
+    <p>Adresse : Rue Edouard Dewèze 7, 7021 Mons, Belgique.<br>
+    E-mail : <a href="mailto:micheldewael@gmail.com">micheldewael@gmail.com</a>.</p>
+    <p>Responsable de la publication : Michel De Wael.</p>
+    <p>Carspitch n’est pas exploité par une société et ne dispose ni de numéro d’entreprise (BCE) ni de numéro de TVA.</p>
     <h2>Hébergement</h2>
     <p>Le site est hébergé par Cloudflare, Inc. (Cloudflare Workers), 101 Townsend Street, San Francisco, CA 94107, États-Unis — <a href="https://www.cloudflare.com/" rel="noopener">cloudflare.com</a>. L’hébergeur conserve des journaux techniques pour la sécurité et le fonctionnement du service.</p>
     <h2>Nature du site</h2>
@@ -209,6 +214,8 @@ img { max-width:100%; height:auto; }
 // Mesure de fréquentation anonyme : chemin, langue, référent, type d'appareil.
 // Pas de cookie, pas d'identifiant, pas d'adresse IP envoyée par la page.
 (() => { try {
+  // Respect des signaux d'opposition du navigateur.
+  if (navigator.doNotTrack === '1' || window.doNotTrack === '1' || navigator.globalPrivacyControl === true) return;
   const endpoint = "/api/analytics";
   const body = new Blob([JSON.stringify({
     path: window.location.pathname,
