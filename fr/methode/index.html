@@ -63,6 +63,7 @@ img { max-width:100%; height:auto; }
 .signup-form .btn:disabled { opacity:.6; cursor:progress; }
 .signup-form .form-feedback { min-height:20px; font-size:13px; margin:9px 0 0; }
 .signup-form .form-feedback.err { color:#b91c1c; }
+.signup-form .form-feedback.ok { color:#047857; }
 .signup-form .micro { margin:9px 0 0; text-align:center; font-size:11px; color:var(--muted); line-height:1.5; }
 .signup-success { background:#f0fdf4; border:1px solid #86efac; border-radius:12px; padding:18px; }
 .signup-success .kicker { color:#15803d; }
@@ -248,13 +249,13 @@ img { max-width:100%; height:auto; }
 // Mesure de fréquentation anonyme : chemin, langue, référent, type d'appareil.
 // Pas de cookie, pas d'identifiant, pas d'adresse IP envoyée par la page.
 (() => { try {
-  const endpoint = "https://ncyojcdsgxkocxdmyhdl.supabase.co/functions/v1/analytics";
-  const body = JSON.stringify({
+  const endpoint = "/api/analytics";
+  const body = new Blob([JSON.stringify({
     path: window.location.pathname,
     lang: document.documentElement.lang || '',
     ref: document.referrer || '',
     device: window.matchMedia && window.matchMedia('(max-width: 700px)').matches ? 'mobile' : 'desktop',
-  });
+  })], { type: 'application/json' });
   if (navigator.sendBeacon) navigator.sendBeacon(endpoint, body);
 } catch (error) { /* jamais bloquant */ } })();
 </script>

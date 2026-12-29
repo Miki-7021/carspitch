@@ -63,6 +63,7 @@ img { max-width:100%; height:auto; }
 .signup-form .btn:disabled { opacity:.6; cursor:progress; }
 .signup-form .form-feedback { min-height:20px; font-size:13px; margin:9px 0 0; }
 .signup-form .form-feedback.err { color:#b91c1c; }
+.signup-form .form-feedback.ok { color:#047857; }
 .signup-form .micro { margin:9px 0 0; text-align:center; font-size:11px; color:var(--muted); line-height:1.5; }
 .signup-success { background:#f0fdf4; border:1px solid #86efac; border-radius:12px; padding:18px; }
 .signup-success .kicker { color:#15803d; }
@@ -292,8 +293,7 @@ img { max-width:100%; height:auto; }
   </div>
 </main><script>
 (() => {
-  const ENDPOINT = "https://ncyojcdsgxkocxdmyhdl.supabase.co/functions/v1/alert-request";
-  const VEHICLE = "le Radar à pépites Carspitch";
+  const ENDPOINT = "/api/newsletter/request";
   const MSG = {
     emailRequired: 'Indiquez votre adresse e-mail.',
     emailInvalid: 'Cette adresse e-mail ne semble pas valide.',
@@ -302,7 +302,8 @@ img { max-width:100%; height:auto; }
     sending: 'Envoi en cours…',
     error: 'L’envoi a échoué. Réessayez dans un instant.',
     emailFailed: 'L’e-mail de confirmation n’a pas pu être envoyé. Réessayez dans un instant.',
-    tooFast: 'Trop de demandes rapprochées. Patientez 30 secondes puis réessayez.'
+    tooFast: 'Trop de demandes rapprochées. Patientez quelques minutes puis réessayez.',
+    already: 'Cette adresse est déjà inscrite au Radar. Vous recevrez le prochain numéro.'
   };
   const forms = [...document.querySelectorAll('form[data-newsletter-form]')];
   for (const form of forms) {
@@ -323,20 +324,26 @@ img { max-width:100%; height:auto; }
         const response = await fetch(ENDPOINT, {
           method: 'POST', headers: { 'content-type': 'application/json' },
           body: JSON.stringify({
-            vehicle: VEHICLE, brand: '', model: '', budget: '', years: '',
-            year_from: null, year_to: null, max_km: '', country,
-            contact: '', email, website: String(form.elements.website.value || ''), lang: 'fr'
+            email, country, consent: true, website: String(form.elements.website.value || ''), lang: 'fr'
           })
         });
         const result = await response.json().catch(() => ({}));
-        if (response.ok && result.channel === 'email') {
+        if (response.ok && result.ok && result.status === 'already') {
+          feedback.textContent = MSG.already;
+          feedback.className = 'form-feedback ok';
+          submit.disabled = false; submit.textContent = 'Recevoir le Radar';
+          return;
+        }
+        if (response.ok && result.ok) {
           form.hidden = true;
           if (success) { success.hidden = false; success.focus(); success.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
           return;
         }
         if (response.status === 429 || result.error === 'too_many_requests') feedback.textContent = MSG.tooFast;
         else if (result.error === 'invalid_email') feedback.textContent = MSG.emailInvalid;
-        else if (result.error === 'email_failed' || result.error === 'email_unavailable') feedback.textContent = MSG.emailFailed;
+        else if (result.error === 'consent_required') feedback.textContent = MSG.consentRequired;
+        else if (result.error === 'invalid_country') feedback.textContent = MSG.countryRequired;
+        else if (result.error === 'email_failed' || result.error === 'email_unavailable' || result.error === 'config_error') feedback.textContent = MSG.emailFailed;
         else feedback.textContent = MSG.error;
         feedback.className = 'form-feedback err';
         submit.disabled = false; submit.textContent = 'Recevoir le Radar';
@@ -356,13 +363,13 @@ img { max-width:100%; height:auto; }
 // Mesure de fréquentation anonyme : chemin, langue, référent, type d'appareil.
 // Pas de cookie, pas d'identifiant, pas d'adresse IP envoyée par la page.
 (() => { try {
-  const endpoint = "https://ncyojcdsgxkocxdmyhdl.supabase.co/functions/v1/analytics";
-  const body = JSON.stringify({
+  const endpoint = "/api/analytics";
+  const body = new Blob([JSON.stringify({
     path: window.location.pathname,
     lang: document.documentElement.lang || '',
     ref: document.referrer || '',
     device: window.matchMedia && window.matchMedia('(max-width: 700px)').matches ? 'mobile' : 'desktop',
-  });
+  })], { type: 'application/json' });
   if (navigator.sendBeacon) navigator.sendBeacon(endpoint, body);
 } catch (error) { /* jamais bloquant */ } })();
 </script>

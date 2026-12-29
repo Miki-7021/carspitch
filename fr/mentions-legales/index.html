@@ -63,6 +63,7 @@ img { max-width:100%; height:auto; }
 .signup-form .btn:disabled { opacity:.6; cursor:progress; }
 .signup-form .form-feedback { min-height:20px; font-size:13px; margin:9px 0 0; }
 .signup-form .form-feedback.err { color:#b91c1c; }
+.signup-form .form-feedback.ok { color:#047857; }
 .signup-form .micro { margin:9px 0 0; text-align:center; font-size:11px; color:var(--muted); line-height:1.5; }
 .signup-success { background:#f0fdf4; border:1px solid #86efac; border-radius:12px; padding:18px; }
 .signup-success .kicker { color:#15803d; }
@@ -189,7 +190,7 @@ img { max-width:100%; height:auto; }
     <h2>Éditeur du site</h2>
     <p>Carspitch est un site éditorial indépendant consacré à la fiabilité des voitures d’occasion et à une sélection hebdomadaire d’annonces, édité par <strong>Michel</strong> — Carspitch. Contact : <a href="mailto:contact@carspitch.app">contact@carspitch.app</a>. Responsable de la publication : Michel.</p>
     <h2>Hébergement</h2>
-    <p>Le site est hébergé par GitHub, Inc. (GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis — <a href="https://github.com/" rel="noopener">github.com</a>. L’hébergeur conserve des journaux techniques pour la sécurité et le fonctionnement du service.</p>
+    <p>Le site est hébergé par Cloudflare, Inc. (Cloudflare Workers), 101 Townsend Street, San Francisco, CA 94107, États-Unis — <a href="https://www.cloudflare.com/" rel="noopener">cloudflare.com</a>. L’hébergeur conserve des journaux techniques pour la sécurité et le fonctionnement du service.</p>
     <h2>Nature du site</h2>
     <p>Carspitch publie des dossiers d’information sur la fiabilité automobile et une lettre d’information sélectionnant des annonces publiques. Aucune vente de véhicule ni aucun service d’expertise n’y est réalisé. Les annonces citées renvoient vers leurs plateformes d’origine ; les prix et disponibilités peuvent changer à tout moment.</p>
     <p>Le site peut contenir des liens d’affiliation vers des services utiles à l’achat (historique du véhicule, assurance) ; ils sont signalés et n’influencent ni la shortlist, ni la sélection des pépites, ni les dossiers.</p>
@@ -208,13 +209,13 @@ img { max-width:100%; height:auto; }
 // Mesure de fréquentation anonyme : chemin, langue, référent, type d'appareil.
 // Pas de cookie, pas d'identifiant, pas d'adresse IP envoyée par la page.
 (() => { try {
-  const endpoint = "https://ncyojcdsgxkocxdmyhdl.supabase.co/functions/v1/analytics";
-  const body = JSON.stringify({
+  const endpoint = "/api/analytics";
+  const body = new Blob([JSON.stringify({
     path: window.location.pathname,
     lang: document.documentElement.lang || '',
     ref: document.referrer || '',
     device: window.matchMedia && window.matchMedia('(max-width: 700px)').matches ? 'mobile' : 'desktop',
-  });
+  })], { type: 'application/json' });
   if (navigator.sendBeacon) navigator.sendBeacon(endpoint, body);
 } catch (error) { /* jamais bloquant */ } })();
 </script>
