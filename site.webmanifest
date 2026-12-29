@@ -1,0 +1,21 @@
+{
+  "name": "Carspitch — Le Radar à pépites",
+  "short_name": "Carspitch",
+  "description": "Le Radar à pépites : les bonnes occasions, sans éplucher les annonces.",
+  "start_url": "/fr/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
