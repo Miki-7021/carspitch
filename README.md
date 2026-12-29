@@ -10,9 +10,11 @@ Aucune fiche pSEO, aucun multilingue, aucun contenu généré à la chaîne.
 
 ## État de déploiement
 
-- **Site en ligne actuel** : ancienne version 6 langues sur `main` / GitHub Pages.
+- **DNS** : `carspitch.app` utilise Cloudflare depuis le 29 décembre 2026 (nameservers Gandi remplacés ; zone active). Les 27 enregistrements sont en DNS only pour préserver l'existant.
+- **Site en ligne actuel** : ancienne version 6 langues sur `main` / GitHub Pages, toujours servie via le DNS Cloudflare.
 - **Aperçu Cloudflare** : `https://carspitch.micheldewael.workers.dev` (Worker `carspitch`, assets statiques + API + D1 UE + cron).
-- **Bascule DNS** Gandi → Cloudflare et bascule du site vers le Worker : pas encore faites ; elles attendent la relecture des textes et l'accès au registraire.
+- **Bascule du site vers le Worker** : pas encore faite ; elle attend la relecture des textes. Il faudra ensuite retirer les A/AAAA GitHub Pages, attacher `carspitch.app` au Worker et désactiver GitHub Pages.
+- **Contact** : `contact@carspitch.app` est un alias Gandi de `alertes@carspitch.app` ; l'envoi des e-mails passe par Brevo.
 
 Le code du Worker, le schéma D1 et la configuration Wrangler se trouvent dans le workspace, sous `autoreport/worker/` et `autoreport/wrangler.toml` (hors de ce dépôt de site construit). Les secrets ne sont jamais versionnés.
 
