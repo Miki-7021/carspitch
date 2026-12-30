@@ -19,6 +19,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Page introuvable | Carspitch">
 <meta name="twitter:description" content="Cette page n’existe pas ou plus.">
+<noscript><style>.signup-form > *:not(noscript){display:none !important}</style></noscript>
 <style>
 :root { --ink:#0f172a; --muted:#64748b; --line:#e2e8f0; --bg:#f4f8fb; --accent:#0ea5e9; --blue:#0369a1; --green:#0b7; }
 * { box-sizing:border-box; }
@@ -111,6 +112,8 @@ img { max-width:100%; height:auto; }
 .article-footer { margin-top:28px; padding-top:16px; border-top:1px solid var(--line); font-size:13px; color:var(--muted); }
 .article-footer a { font-weight:600; }
 .article-footer .ai-note { margin:8px 0 0; }
+.author-box { margin-top:22px; padding:14px 16px; border:1px solid var(--line); border-radius:12px; background:#f8fafc; font-size:13px; color:#334155; }
+.article-body .author-box p { margin:0; color:#334155; }
 .section.alt { background:linear-gradient(135deg,#f0f9ff,#ffffff); border-color:#bae6fd; }
 .two-col { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:16px; }
 .panel { border:1px solid var(--line); border-radius:13px; padding:18px 20px; }
@@ -181,17 +184,7 @@ img { max-width:100%; height:auto; }
     <h1 style="font-size:36px;border:0">Cette page n’existe pas ou plus.</h1>
     <p class="intro">Carspitch a été recentré : les anciennes fiches ont été retirées. Il reste le Radar à pépites et trois dossiers de fond.</p>
     <p><a class="btn" href="/fr/">Aller à l’accueil</a> &nbsp; <a href="/fr/radar/">Voir le Radar</a> &nbsp; <a href="/fr/fiabilite/">Lire les dossiers</a></p>
-  </section></main>
-  <script>
-  (() => {
-    const p = window.location.pathname;
-    const target = p === '/fr/alerte/' || p.startsWith('/fr/alerte/') ? '/fr/radar/'
-      : /^\/(en|de|nl|es|it)\//.test(p) ? '/fr/'
-      : /^\/fr\/(voiture|prix|marque|comparer|classement|marques)\//.test(p) ? '/fr/'
-      : '';
-    if (target) window.location.replace(target);
-  })();
-  </script><footer class="site-footer"><div class="wrap footer-inner">
+  </section></main><footer class="site-footer"><div class="wrap footer-inner">
     <div>© 2026 Carspitch — Le Radar à pépites. Site indépendant, sans publicité tierce ni cookie publicitaire.</div>
     <div class="footer-links"><a href="/fr/a-propos/">À propos</a><a href="/fr/mentions-legales/">Mentions légales</a><a href="/fr/confidentialite/">Confidentialité</a><a href="/fr/desinscription/">Désinscription</a><a href="/fr/contact/">Contact</a></div>
   </div></footer><script>
