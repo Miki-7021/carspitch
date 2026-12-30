@@ -152,6 +152,42 @@ img { max-width:100%; height:auto; }
 .status-box .status.err { color:#b91c1c; }
 .task-list { margin:16px 0 0; }
 .task-list li { margin:8px 0; }
+.data-table { width:100%; border-collapse:collapse; margin:16px 0 6px; font-size:14px; }
+.data-table th, .data-table td { border-bottom:1px solid var(--line); padding:9px 11px; text-align:left; vertical-align:top; }
+.data-table th { font-size:12px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); background:#f8fafc; }
+.data-table td { color:#334155; }
+/* Radar — archives et numéros publiés */
+.btn { display:inline-block; padding:11px 18px; border-radius:10px; background:var(--ink); color:#fff; font-weight:700; font-size:14px; line-height:1.25; text-decoration:none; }
+.btn:hover { background:#1e293b; }
+.issue-archive { display:grid; gap:12px; margin-top:14px; }
+.issue-card { display:block; border:1px solid var(--line); border-radius:13px; padding:17px 19px; text-decoration:none; color:var(--ink); background:#fff; }
+.issue-card:hover { border-color:#7dd3fc; box-shadow:0 8px 22px rgba(15,23,42,.06); }
+.issue-card h3 { font-size:18px; line-height:1.35; margin:0 0 6px; }
+.issue-card p { font-size:13px; color:var(--muted); margin:0 0 6px; line-height:1.55; }
+.issue-card .meta { margin:0; font-size:12px; color:var(--muted); }
+.issue-card .meta strong { color:var(--blue); }
+.issue-card .d-kicker { font-size:11px; font-weight:800; letter-spacing:.1em; color:#0284c7; margin:0 0 7px; }
+.issue-header { border-bottom:1px solid var(--line); padding-bottom:20px; margin-bottom:6px; }
+.issue-header h1 { font-size:35px; line-height:1.16; letter-spacing:-.03em; margin:0 0 10px; }
+.issue-meta { font-size:13px; color:var(--muted); margin:0 0 14px; }
+.issue-body p { color:#334155; }
+.issue-item { border-top:1px solid var(--line); padding:24px 0 6px; margin-top:22px; }
+.issue-item h2 { font-size:24px; line-height:1.25; letter-spacing:-.02em; margin:0 0 10px; }
+.issue-price { margin:0 0 6px; font-size:15px; color:#334155; }
+.issue-price strong { font-size:27px; letter-spacing:-.02em; color:var(--ink); margin-right:8px; }
+.issue-price span { color:var(--muted); font-size:13px; }
+.issue-price .discount { color:#0b7a55; font-weight:800; }
+.issue-facts { font-size:13px; color:var(--muted); margin:0 0 14px; }
+.issue-item p { color:#334155; }
+.issue-item .issue-check-title { font-size:14px; font-weight:700; color:var(--ink); margin:14px 0 4px; }
+.issue-checks { margin:8px 0 16px; padding-left:20px; }
+.issue-checks li { margin:5px 0; font-size:14px; color:#334155; line-height:1.55; }
+.issue-rejected { background:#fff7ed; border:1px solid #fed7aa; border-radius:13px; padding:20px 22px; margin-top:26px; }
+.issue-rejected .kicker { color:#c2410c; }
+.issue-rejected h2 { font-size:21px; line-height:1.3; margin:0 0 8px; }
+.issue-rejected p { color:#475569; font-size:14px; margin:0; }
+.issue-foot { margin-top:26px; padding-top:16px; border-top:1px solid var(--line); font-size:13px; color:var(--muted); }
+.issue-foot p { color:var(--muted); }
 @media (max-width:860px) {
   .hero { grid-template-columns:1fr; padding:28px 24px; gap:24px; }
   .hero h1 { font-size:33px; }
@@ -194,9 +230,10 @@ img { max-width:100%; height:auto; }
     <p>Cette politique décrit les données traitées par Carspitch.app et vos droits. Responsable du traitement : <strong>Michel De Wael</strong>, Rue Edouard Dewèze 7, 7021 Mons, Belgique — <a href="mailto:micheldewael@gmail.com">micheldewael@gmail.com</a>.</p>
     <p>Cette politique s’applique au site Carspitch et au Radar à pépites. Elle est rédigée conformément au Règlement général sur la protection des données (RGPD).</p>
     <h2>Ce que nous ne faisons pas</h2>
-    <p>Pas de cookie publicitaire, pas de revente de données, pas de profilage publicitaire. Aucune donnée n’est vendue. Aucune décision automatisée n’est prise à partir de vos données.</p>
+    <p>Pas de cookie publicitaire, pas de revente de données, pas de profilage publicitaire. Aucune donnée n’est vendue. Aucune décision automatisée n’est prise à partir de vos données. Les e-mails du Radar ne contiennent ni pixel de suivi, ni mesure d’ouverture ou de clic.</p>
     <h2>Inscription au Radar</h2>
     <p>Le formulaire d’inscription collecte votre adresse e-mail, votre pays (Belgique ou France) et votre consentement. Ces informations sont nécessaires pour gérer votre inscription ; sans elles, celle-ci ne peut pas être traitée. Sont associés à votre inscription le statut (en attente, confirmée ou désinscrite), les dates de demande, de confirmation et de désinscription, la version du consentement et le nombre de demandes. Ces données servent à vous envoyer l’e-mail de confirmation (double validation), puis le Radar hebdomadaire. <strong>Base légale : votre consentement</strong> (art. 6.1.a du RGPD). Vous pouvez le retirer à tout moment avec le lien de désinscription ; ce retrait ne remet pas en cause la licéité du traitement effectué avant le retrait. Destinataires : l’éditeur, Cloudflare (hébergement du site et base d’inscriptions D1 avec juridiction européenne) et Brevo (envoi des e-mails). Une inscription non confirmée ne reçoit aucun numéro. Chaque e-mail contient un lien de désinscription ; vous pouvez aussi demander la suppression de vos données à <a href="mailto:micheldewael@gmail.com">micheldewael@gmail.com</a>.</p>
+    <p>Pour éviter les doublons et documenter les envois, un journal associe à votre inscription les numéros du Radar qui vous ont été envoyés (numéro, date et statut d’envoi, éventuel code d’erreur). Ce journal ne contient aucune donnée d’ouverture ou de clic. Il est supprimé avec votre inscription.</p>
     <h2>Contact par e-mail</h2>
     <p>Si vous écrivez à contact@carspitch.app, votre message arrive dans notre boîte Gandi (Gandi SAS, France). Si vous écrivez à micheldewael@gmail.com, il est reçu via Gmail (Google). Dans les deux cas, nous utilisons votre adresse e-mail et votre message uniquement pour vous répondre. <strong>Base légale : notre intérêt légitime à répondre aux demandes qui nous sont adressées</strong> (art. 6.1.f du RGPD).</p>
     <h2>Mesure d’audience</h2>
@@ -204,7 +241,7 @@ img { max-width:100%; height:auto; }
     <h2>Cookies et traceurs</h2>
     <p>Carspitch ne dépose aucun cookie publicitaire, analytique ou de profilage et n’utilise ni stockage local ni identifiant publicitaire. La mesure d’audience décrite ci-dessus fonctionne sans cookie. Des journaux techniques peuvent être conservés par Cloudflare pour la sécurité et le bon fonctionnement du site.</p>
     <h2>Durées de conservation</h2>
-    <p>Inscriptions au Radar : votre adresse, votre pays et les données de consentement sont conservés tant que votre inscription est active. Une inscription en attente non confirmée est supprimée 30 jours après la dernière demande. En cas de désinscription, votre adresse et les données associées à votre inscription sont conservées pendant 24 mois dans notre liste de suppression interne afin de garantir que vous ne recevrez plus le Radar, puis supprimées. Messages de contact : conservés le temps nécessaire à la réponse, et au plus tard 12 mois après le dernier échange. Données de mesure d’audience : 13 mois, sans identifiant. Journaux techniques de l’hébergeur : selon la politique de conservation de Cloudflare.</p>
+    <p>Inscriptions au Radar : votre adresse, votre pays et les données de consentement sont conservés tant que votre inscription est active. Une inscription en attente non confirmée est supprimée 30 jours après la dernière demande. En cas de désinscription, votre adresse et les données associées à votre inscription sont conservées pendant 24 mois dans notre liste de suppression interne afin de garantir que vous ne recevrez plus le Radar, puis supprimées. Le journal d’envoi associé à votre inscription est supprimé avec celle-ci, au plus tard 24 mois après la désinscription. Messages de contact : conservés le temps nécessaire à la réponse, et au plus tard 12 mois après le dernier échange. Données de mesure d’audience : 13 mois, sans identifiant. Journaux techniques de l’hébergeur : selon la politique de conservation de Cloudflare.</p>
     <h2>Vos droits</h2>
     <p>Vous disposez d’un droit d’accès, de rectification, d’effacement, d’opposition, de limitation, de portabilité et de retrait de votre consentement. Écrivez à <a href="mailto:micheldewael@gmail.com">micheldewael@gmail.com</a>. Nous répondons dans un délai d’un mois ; ce délai peut être prolongé de deux mois pour les demandes complexes. Si nous avons un doute raisonnable sur votre identité, nous pouvons demander des informations complémentaires. Vous pouvez également introduire une réclamation auprès de l’Autorité de protection des données (APD), Rue de la Presse 35, 1000 Bruxelles, Belgique — <a href="mailto:contact@apd-gba.be">contact@apd-gba.be</a> — <a href="https://www.autoriteprotectiondonnees.be/" rel="noopener">autoriteprotectiondonnees.be</a> — ou auprès de l’autorité de contrôle de votre pays de résidence.</p>
     <h2>Sécurité</h2>
@@ -213,7 +250,7 @@ img { max-width:100%; height:auto; }
     <p>Le site est hébergé par Cloudflare, Inc. (Cloudflare Workers, États-Unis) ; les inscriptions sont stockées dans une base Cloudflare D1 configurée avec la juridiction européenne, les e-mails envoyés via Brevo, la boîte de contact hébergée par Gandi (Gandi SAS, France) et les messages adressés à micheldewael@gmail.com reçus via Gmail (Google). Ces prestataires peuvent traiter des données hors Union européenne ; ces transferts sont encadrés par les garanties prévues par le RGPD (clauses contractuelles types ou mécanisme équivalent). L’hébergeur peut journaliser les adresses IP pour la sécurité et le fonctionnement du site.</p>
     <h2>Anciennes demandes d’alerte</h2>
     <p>Les demandes d’alerte par modèle enregistrées avant le 28 décembre 2026 ne sont plus utilisées par le Radar. Le projet Supabase qui les hébergeait a été supprimé et l’archive de sauvegarde a été supprimée le 29 décembre 2026. Aucune donnée de ces anciennes demandes n’est conservée par Carspitch. Les anciens liens de confirmation et de désinscription ne fonctionnent plus.</p>
-    <p><em>Dernière mise à jour : 29 décembre 2026.</em></p>
+    <p><em>Dernière mise à jour : 30 décembre 2026.</em></p>
   </article>
 </main>
 <footer class="site-footer"><div class="wrap footer-inner">

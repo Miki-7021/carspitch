@@ -1,6 +1,6 @@
 # Carspitch — site minimaliste
 
-Ce dépôt contient la coquille minimale de Carspitch : **15 fichiers HTML**, **11 URLs indexables**, français uniquement.
+Ce dépôt contient la coquille minimale de Carspitch : **15 fichiers HTML** et **11 URLs indexables** de base, français uniquement. Chaque numéro publié du Radar ajoute une page d’archive `/fr/radar/<date>/` et une URL au sitemap.
 Aucune fiche pSEO, aucun multilingue, aucun contenu généré à la chaîne. Les dossiers de fond sont sourcés, rédigés avec l’aide d’une IA et validés par Michel ; la mention figure sur chaque dossier.
 
 - Accueil / Radar : `/fr/`, `/fr/radar/`
@@ -12,8 +12,8 @@ Aucune fiche pSEO, aucun multilingue, aucun contenu généré à la chaîne. Les
 
 - **Production** : `carspitch.app` est servi par **Cloudflare Workers** (domaine personnalisé, HTTPS), avec les assets statiques, l'API d'inscription et la mesure d'audience.
 - **DNS** : nameservers Cloudflare ; les A/AAAA de l'apex sont gérés par le Custom Domain du Worker ; le CNAME `www` reste la redirection Gandi vers l'apex. Les MX, SPF, DKIM et SRV Gandi Mail ainsi que DKIM Brevo et DMARC sont conservés.
-- **Données** : base Cloudflare **D1 juridiction UE** (`carspitch-newsletter`), tables `subscribers` et `page_views`.
-- **E-mails** : envoi par Brevo (`alertes@carspitch.app`), réponse vers `contact@carspitch.app`, qui est un alias Gandi de `alertes@carspitch.app`.
+- **Données** : base Cloudflare **D1 juridiction UE** (`carspitch-newsletter`), tables `subscribers`, `page_views`, `radar_issues` et `radar_deliveries`.
+- **E-mails** : envoi par Brevo (`alertes@carspitch.app`), réponse vers `contact@carspitch.app`, qui est un alias Gandi de `alertes@carspitch.app`. Le Radar n’utilise ni pixel ni mesure d’ouverture ou de clic.
 - **GitHub Pages et l'ancien workflow d'alertes sont arrêtés.** L'ancien site reste archivé : tag `archive-site-6-langues-2026-12-28`, branche `archive/site-6-langues-2026-12-28`, zips dans `sauvegardes/`.
 - L'aperçu `https://carspitch.micheldewael.workers.dev` reste disponible pour les tests.
 
@@ -26,7 +26,18 @@ Le Worker est exécuté avant les assets (`run_worker_first = true` dans `wrangl
 
 Aucune redirection massive vers l'accueil. La page 404 reste un vrai 404 et ne redirige plus en JavaScript. La logique et ses tests sont dans `worker/legacy.mjs` et `worker/legacy.test.mjs`.
 
-Le code du Worker, le schéma D1 et la configuration Wrangler se trouvent dans le workspace, sous `autoreport/worker/` et `autoreport/wrangler.toml` (hors de ce dépôt de site construit). Les secrets (`TOKEN_SECRET`, `BREVO_API_KEY`) ne sont jamais versionnés. Le fichier `autoreport/cloudflare-migration-2026-12-29.md` documente la bascule.
+Le code du Worker, le schéma D1 et la configuration Wrangler se trouvent dans le workspace, sous `autoreport/worker/` et `autoreport/wrangler.toml` (hors de ce dépôt de site construit). Les secrets (`TOKEN_SECRET`, `BREVO_API_KEY`, `RADAR_ADMIN_TOKEN`) ne sont jamais versionnés. Le fichier `autoreport/cloudflare-migration-2026-12-29.md` documente la bascule et le pipeline Radar.
+
+## Radar à pépites — pipeline
+
+Le pipeline vit dans le workspace, sous `autoreport/radar/` :
+
+- `scan.mjs` interroge **AutoScout24 (Belgique, France)** et **2ememain (Belgique)** sur la shortlist de huit modèles, calcule les médianes comparables et écrit un **brouillon** dans `issues/<date>.json` ;
+- `review.mjs` affiche le brouillon et ses alternatives ; `--approve` le passe en `approved`, sans rien publier ni envoyer ;
+- `publish.mjs <date>` vérifie les liens, construit et contrôle le site, déploie, puis envoie aux abonnés confirmés via le Worker (journal D1, liens de désinscription individuels). Seuls les numéros `published` sont rendus par le build et ajoutés au sitemap ;
+- `weekly.mjs` lance le scan du lundi et notifie Michel du brouillon (notification interne uniquement). Il n’approuve ni ne publie aucun numéro.
+
+La tâche Windows `Carspitch Radar` exécute `weekly.mjs` le lundi à 07:00 (session ouverte requise). Les brouillons, alternatives et URL de l’annonce écartée restent locaux ; seuls les champs éditoriaux sont publiés.
 
 ## Build, QA et déploiement
 

@@ -148,6 +148,42 @@ img { max-width:100%; height:auto; }
 .status-box .status.err { color:#b91c1c; }
 .task-list { margin:16px 0 0; }
 .task-list li { margin:8px 0; }
+.data-table { width:100%; border-collapse:collapse; margin:16px 0 6px; font-size:14px; }
+.data-table th, .data-table td { border-bottom:1px solid var(--line); padding:9px 11px; text-align:left; vertical-align:top; }
+.data-table th { font-size:12px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); background:#f8fafc; }
+.data-table td { color:#334155; }
+/* Radar — archives et numéros publiés */
+.btn { display:inline-block; padding:11px 18px; border-radius:10px; background:var(--ink); color:#fff; font-weight:700; font-size:14px; line-height:1.25; text-decoration:none; }
+.btn:hover { background:#1e293b; }
+.issue-archive { display:grid; gap:12px; margin-top:14px; }
+.issue-card { display:block; border:1px solid var(--line); border-radius:13px; padding:17px 19px; text-decoration:none; color:var(--ink); background:#fff; }
+.issue-card:hover { border-color:#7dd3fc; box-shadow:0 8px 22px rgba(15,23,42,.06); }
+.issue-card h3 { font-size:18px; line-height:1.35; margin:0 0 6px; }
+.issue-card p { font-size:13px; color:var(--muted); margin:0 0 6px; line-height:1.55; }
+.issue-card .meta { margin:0; font-size:12px; color:var(--muted); }
+.issue-card .meta strong { color:var(--blue); }
+.issue-card .d-kicker { font-size:11px; font-weight:800; letter-spacing:.1em; color:#0284c7; margin:0 0 7px; }
+.issue-header { border-bottom:1px solid var(--line); padding-bottom:20px; margin-bottom:6px; }
+.issue-header h1 { font-size:35px; line-height:1.16; letter-spacing:-.03em; margin:0 0 10px; }
+.issue-meta { font-size:13px; color:var(--muted); margin:0 0 14px; }
+.issue-body p { color:#334155; }
+.issue-item { border-top:1px solid var(--line); padding:24px 0 6px; margin-top:22px; }
+.issue-item h2 { font-size:24px; line-height:1.25; letter-spacing:-.02em; margin:0 0 10px; }
+.issue-price { margin:0 0 6px; font-size:15px; color:#334155; }
+.issue-price strong { font-size:27px; letter-spacing:-.02em; color:var(--ink); margin-right:8px; }
+.issue-price span { color:var(--muted); font-size:13px; }
+.issue-price .discount { color:#0b7a55; font-weight:800; }
+.issue-facts { font-size:13px; color:var(--muted); margin:0 0 14px; }
+.issue-item p { color:#334155; }
+.issue-item .issue-check-title { font-size:14px; font-weight:700; color:var(--ink); margin:14px 0 4px; }
+.issue-checks { margin:8px 0 16px; padding-left:20px; }
+.issue-checks li { margin:5px 0; font-size:14px; color:#334155; line-height:1.55; }
+.issue-rejected { background:#fff7ed; border:1px solid #fed7aa; border-radius:13px; padding:20px 22px; margin-top:26px; }
+.issue-rejected .kicker { color:#c2410c; }
+.issue-rejected h2 { font-size:21px; line-height:1.3; margin:0 0 8px; }
+.issue-rejected p { color:#475569; font-size:14px; margin:0; }
+.issue-foot { margin-top:26px; padding-top:16px; border-top:1px solid var(--line); font-size:13px; color:var(--muted); }
+.issue-foot p { color:var(--muted); }
 @media (max-width:860px) {
   .hero { grid-template-columns:1fr; padding:28px 24px; gap:24px; }
   .hero h1 { font-size:33px; }
