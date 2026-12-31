@@ -32,12 +32,14 @@ Le code du Worker, le schéma D1 et la configuration Wrangler se trouvent dans l
 
 Le pipeline vit dans le workspace, sous `autoreport/radar/` :
 
-- `scan.mjs` interroge **AutoScout24 (Belgique, France)** et **2ememain (Belgique)** sur la shortlist de huit modèles, calcule les médianes comparables et écrit un **brouillon** dans `issues/<date>.json` ;
+- `scan.mjs` interroge **AutoScout24 (Belgique, France)** et **2ememain (Belgique)** sur la shortlist de douze modèles (huit japonais, quatre européens à fort volume), calcule les médianes comparables et écrit un **brouillon** dans `issues/<date>.json` ;
 - `review.mjs` affiche le brouillon et ses alternatives ; `--approve` le passe en `approved`, sans rien publier ni envoyer ;
 - `publish.mjs <date>` vérifie les liens, construit et contrôle le site, déploie, puis envoie aux abonnés confirmés via le Worker (journal D1, liens de désinscription individuels). Seuls les numéros `published` sont rendus par le build et ajoutés au sitemap ;
 - `weekly.mjs` lance le scan du lundi et notifie Michel du brouillon (notification interne uniquement). Il n’approuve ni ne publie aucun numéro.
 
 La tâche Windows `Carspitch Radar` exécute `weekly.mjs` le lundi à 07:00 (session ouverte requise). Les brouillons, alternatives et URL de l’annonce écartée restent locaux ; seuls les champs éditoriaux sont publiés.
+
+La comparaison est segmentée par pays, motorisation, boîte et palier de puissance ; le vendeur (professionnel/particulier) est pris en compte. La grille de décote dépend de la tranche de médiane (double condition en pourcentage et en euros) : 15 %/1 000 € sous 10 000 €, 12 %/1 500 € de 10 000 à 20 000 €, 10 %/2 500 € au-delà. Chaque modèle a une fenêtre d’années, un plafond de prix et une whitelist moteur (voir `radar/config.mjs`). Une semaine sans au moins trois modèles avec une pépite saine ne produit pas de numéro.
 
 ## Build, QA et déploiement
 
