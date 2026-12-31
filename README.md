@@ -32,7 +32,7 @@ Le code du Worker, le schéma D1 et la configuration Wrangler se trouvent dans l
 
 Le pipeline vit dans le workspace, sous `autoreport/radar/` :
 
-- `scan.mjs` interroge **AutoScout24 (Belgique, France)** et **2ememain (Belgique)** sur la shortlist de vingt-et-un modèles (japonais, européens/coréens, quatre électriques), calcule les médianes comparables et écrit un **brouillon** dans `issues/<date>.json` ;
+- `scan.mjs` interroge **AutoScout24 (Belgique, France)** et **2ememain (Belgique)** sur la shortlist de 21 modèles (japonais, européens/coréens, quatre électriques), calcule les médianes comparables et écrit un **brouillon** dans `issues/<date>.json` ;
 - `review.mjs` affiche le brouillon et ses alternatives ; `--approve` le passe en `approved`, sans rien publier ni envoyer ;
 - `publish.mjs <date>` vérifie les liens, construit et contrôle le site, déploie, puis envoie aux abonnés confirmés via le Worker (journal D1, liens de désinscription individuels). Seuls les numéros `published` sont rendus par le build et ajoutés au sitemap ;
 - `weekly.mjs` lance le scan du lundi et notifie Michel du brouillon (notification interne uniquement). Il n’approuve ni ne publie aucun numéro.
