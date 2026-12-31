@@ -281,7 +281,7 @@ img { max-width:100%; height:auto; }
     <h2>Un radar, pas un moteur de recherche.</h2>
     <p class="intro">Le Radar ne référence pas toutes les voitures. Il suit une petite shortlist de 21 modèles réputés fiables, repère les annonces sous-cotées, puis les passe au crible.</p>
     <div class="steps">
-      <div class="step"><p class="num">01</p><h3>Le scan observe</h3><p>Chaque semaine, il interroge AutoScout24 (Belgique, France) et 2ememain (Belgique) sur la shortlist, puis calcule une médiane à partir d’annonces comparables.</p></div>
+      <div class="step"><p class="num">01</p><h3>Le scan observe</h3><p>Chaque semaine, il interroge AutoScout24 (Belgique, France) et 2ememain (Belgique) sur la shortlist, puis estime un prix attendu à partir d’annonces comparables (régression âge + km ou panier étroit).</p></div>
       <div class="step"><p class="num">02</p><h3>Le filtre prix retient</h3><p>Grille par prix : 15 % et 1 000 € minimum sous 10 000 € ; 12 % et 1 500 € de 10 000 à 20 000 € ; 10 % et 2 500 € au-delà. La comparaison se fait à pays, motorisation, boîte et palier de puissance égaux, vendeur pro/particulier pris en compte, millésime proche et kilométrage voisin ; au moins six annonces comparables.</p></div>
       <div class="step"><p class="num">03</p><h3>On vérifie à la main</h3><p>Version, dossier, photos, cohérence : on garde 3 à 5 annonces et on écrit ce qui mérite votre visite — et ce qu’il faut contrôler.</p></div>
     </div>
@@ -293,7 +293,7 @@ img { max-width:100%; height:auto; }
     <div class="two-col">
       <div class="panel good"><h3>Ce que vous recevez</h3><ul>
         <li>3 à 5 pépites : modèle, version, année, kilométrage et prix.</li>
-        <li>Le prix comparé à la médiane et le nombre d’annonces comparables.</li>
+        <li>Le prix comparé au prix attendu et le nombre d’annonces comparables.</li>
         <li>Pourquoi elle sort du lot, et 2–3 points à contrôler sur place.</li>
         <li>Une « fausse bonne affaire » écartée, pour comprendre le tri.</li>
       </ul></div>
