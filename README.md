@@ -34,6 +34,7 @@ Le pipeline vit dans le workspace, sous `autoreport/radar/` :
 
 - `scan.mjs` interroge **AutoScout24 (Belgique, France)** et **2ememain (Belgique)** sur la shortlist de 21 modèles (japonais, européens/coréens, quatre électriques), calcule les médianes comparables et écrit un **brouillon** dans `issues/<date>.json` ;
 - `review.mjs` affiche le brouillon et ses alternatives ; `--approve` le passe en `approved`, sans rien publier ni envoyer ;
+- `review-ui.mjs` ouvre une interface locale (`127.0.0.1:8787`) pour lire, approuver puis publier depuis le navigateur ; un raccourci « Relire le Radar » est installé sur le Bureau ;
 - `publish.mjs <date>` vérifie les liens, construit et contrôle le site, déploie, puis envoie aux abonnés confirmés via le Worker (journal D1, liens de désinscription individuels). Seuls les numéros `published` sont rendus par le build et ajoutés au sitemap ;
 - `weekly.mjs` lance le scan du lundi et notifie Michel du brouillon (notification interne uniquement). Il n’approuve ni ne publie aucun numéro.
 
